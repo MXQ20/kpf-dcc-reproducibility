@@ -27,6 +27,8 @@ authors:
     given-names: Weiyao
   - family-names: Liu
     given-names: Qinghao
+  - family-names: Zhang
+    given-names: Zhiming
 keywords:
   - cascading failures
   - communication networks
