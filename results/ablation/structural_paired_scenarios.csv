@@ -1,0 +1,1261 @@
+VariantIndex,Variant,Realization,Topology,SnapshotPosition,Trigger,Forcing,VariantFailure,FullFailure,VariantServiceLoss,FullServiceLoss,FailureDifference,ServiceDifference,VariantVsFull
+1,NoTopologyGate,2,ER,66,Independent chaos,Neutral unit OD,0.0,0.01,0.0,0.02,-0.01,-0.02,Better
+1,NoTopologyGate,2,ER,66,Independent chaos,Independent chaos,0.0,0.04,-6.66133814775094e-16,0.1085746421406,-0.04,-0.10857464214060067,Better
+1,NoTopologyGate,2,ER,66,Independent chaos,Cluster-Laplacian chaos,0.26,0.02,0.571016519253734,0.0424603306518302,0.24000000000000002,0.5285561886019038,Worse
+1,NoTopologyGate,2,ER,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.01,1.11022302462516e-15,0.020788973307786,-0.01,-0.02078897330778489,Better
+1,NoTopologyGate,2,ER,66,Independent chaos,Centrality-localized chaos,0.0,0.02,-4.44089209850063e-16,0.0446938736150604,-0.02,-0.044693873615060845,Better
+1,NoTopologyGate,2,ER,66,Independent chaos,Temporal-burst chaos,0.0,0.02,2.22044604925031e-16,0.0436594630887505,-0.02,-0.04365946308875028,Better
+1,NoTopologyGate,2,ER,66,Independent chaos,Signed-dual-lobe chaos,0.21,0.1,0.519187788257675,0.250998999309208,0.10999999999999999,0.268188788948467,Worse
+1,NoTopologyGate,2,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.2,0.0,0.453535353535354,-0.2,-0.453535353535354,Better
+1,NoTopologyGate,2,ER,66,Cluster-Laplacian chaos,Independent chaos,0.04,0.24,0.1085746421406,0.452756271503747,-0.19999999999999998,-0.344181629363147,Better
+1,NoTopologyGate,2,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.26,1.26565424807268e-14,0.570123276447631,-0.26,-0.5701232764476184,Better
+1,NoTopologyGate,2,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.35,1.11022302462516e-15,0.67395317089399,-0.35,-0.6739531708939889,Better
+1,NoTopologyGate,2,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.17,-4.44089209850063e-16,0.313377764201973,-0.17,-0.31337776420197344,Better
+1,NoTopologyGate,2,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.13,2.22044604925031e-16,0.24007952031149,-0.13,-0.24007952031148977,Better
+1,NoTopologyGate,2,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.08,0.19,0.216478623095494,0.436464972344274,-0.11,-0.21998634924878,Better
+1,NoTopologyGate,2,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,2,WS,66,Independent chaos,Independent chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+1,NoTopologyGate,2,WS,66,Independent chaos,Cluster-Laplacian chaos,0.14,0.14,0.300431722719385,0.300431722719385,0.0,0.0,Same
+1,NoTopologyGate,2,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+1,NoTopologyGate,2,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+1,NoTopologyGate,2,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+1,NoTopologyGate,2,WS,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,2,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,2,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+1,NoTopologyGate,2,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.06581410364015e-14,1.06581410364015e-14,0.0,0.0,Same
+1,NoTopologyGate,2,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+1,NoTopologyGate,2,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+1,NoTopologyGate,2,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+1,NoTopologyGate,2,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,2,BA,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,2,BA,66,Independent chaos,Independent chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+1,NoTopologyGate,2,BA,66,Independent chaos,Cluster-Laplacian chaos,0.01,0.01,0.0241353681333578,0.0241353681333578,0.0,0.0,Same
+1,NoTopologyGate,2,BA,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+1,NoTopologyGate,2,BA,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+1,NoTopologyGate,2,BA,66,Independent chaos,Temporal-burst chaos,0.0,0.0,1.33226762955019e-15,1.33226762955019e-15,0.0,0.0,Same
+1,NoTopologyGate,2,BA,66,Independent chaos,Signed-dual-lobe chaos,0.01,0.01,0.0262593756503213,0.0262593756503213,0.0,0.0,Same
+1,NoTopologyGate,2,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,2,BA,66,Cluster-Laplacian chaos,Independent chaos,0.07,0.07,0.11763733639531,0.11763733639531,0.0,0.0,Same
+1,NoTopologyGate,2,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.57651669496772e-14,1.57651669496772e-14,0.0,0.0,Same
+1,NoTopologyGate,2,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+1,NoTopologyGate,2,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.02,0.02,0.0385572713456694,0.0385572713456694,0.0,0.0,Same
+1,NoTopologyGate,2,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.0381188950312817,0.0381188950312817,0.0,0.0,Same
+1,NoTopologyGate,2,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+1,NoTopologyGate,3,ER,66,Independent chaos,Neutral unit OD,0.0,0.02,0.0,0.0397979797979798,-0.02,-0.0397979797979798,Better
+1,NoTopologyGate,3,ER,66,Independent chaos,Independent chaos,0.0,0.03,-4.44089209850063e-16,0.0529690166525489,-0.03,-0.05296901665254934,Better
+1,NoTopologyGate,3,ER,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.02,1.57651669496772e-14,0.0346000934955033,-0.02,-0.03460009349548753,Better
+1,NoTopologyGate,3,ER,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.02,3.33066907387547e-16,0.0350301436453959,-0.02,-0.03503014364539557,Better
+1,NoTopologyGate,3,ER,66,Independent chaos,Centrality-localized chaos,0.0,0.03,5.55111512312578e-16,0.0540254703612936,-0.03,-0.05402547036129304,Better
+1,NoTopologyGate,3,ER,66,Independent chaos,Temporal-burst chaos,0.0,0.02,1.11022302462516e-15,0.0378014136666026,-0.02,-0.03780141366660149,Better
+1,NoTopologyGate,3,ER,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.02,5.55111512312578e-16,0.0360688755539965,-0.02,-0.03606887555399595,Better
+1,NoTopologyGate,3,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,3,ER,66,Cluster-Laplacian chaos,Independent chaos,0.03,0.03,0.0529690166525488,0.0529690166525489,0.0,-9.71445146547012e-17,Same
+1,NoTopologyGate,3,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.57651669496772e-14,1.57651669496772e-14,0.0,0.0,Same
+1,NoTopologyGate,3,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+1,NoTopologyGate,3,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+1,NoTopologyGate,3,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.01,0.01,0.0231520672320717,0.0231520672320717,0.0,0.0,Same
+1,NoTopologyGate,3,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+1,NoTopologyGate,3,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,3,WS,66,Independent chaos,Independent chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+1,NoTopologyGate,3,WS,66,Independent chaos,Cluster-Laplacian chaos,0.49,0.49,0.858364425161268,0.858364425161268,0.0,0.0,Same
+1,NoTopologyGate,3,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+1,NoTopologyGate,3,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+1,NoTopologyGate,3,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+1,NoTopologyGate,3,WS,66,Independent chaos,Signed-dual-lobe chaos,0.05,0.05,0.115424463084916,0.115424463084916,0.0,0.0,Same
+1,NoTopologyGate,3,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,3,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+1,NoTopologyGate,3,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,9.88098491916389e-15,9.88098491916389e-15,0.0,0.0,Same
+1,NoTopologyGate,3,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+1,NoTopologyGate,3,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+1,NoTopologyGate,3,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+1,NoTopologyGate,3,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.05,0.05,0.115424463084916,0.115424463084916,0.0,0.0,Same
+1,NoTopologyGate,3,BA,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,3,BA,66,Independent chaos,Independent chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+1,NoTopologyGate,3,BA,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+1,NoTopologyGate,3,BA,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+1,NoTopologyGate,3,BA,66,Independent chaos,Centrality-localized chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+1,NoTopologyGate,3,BA,66,Independent chaos,Temporal-burst chaos,0.0,0.0,2.22044604925031e-16,2.22044604925031e-16,0.0,0.0,Same
+1,NoTopologyGate,3,BA,66,Independent chaos,Signed-dual-lobe chaos,0.01,0.01,0.0232243432246462,0.0232243432246462,0.0,0.0,Same
+1,NoTopologyGate,3,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,3,BA,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+1,NoTopologyGate,3,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+1,NoTopologyGate,3,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+1,NoTopologyGate,3,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+1,NoTopologyGate,3,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,2.22044604925031e-16,2.22044604925031e-16,0.0,0.0,Same
+1,NoTopologyGate,3,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+1,NoTopologyGate,4,ER,66,Independent chaos,Neutral unit OD,0.0,0.01,0.0,0.02,-0.01,-0.02,Better
+1,NoTopologyGate,4,ER,66,Independent chaos,Independent chaos,0.0,0.01,0.0,0.014447205958417,-0.01,-0.014447205958417,Better
+1,NoTopologyGate,4,ER,66,Independent chaos,Cluster-Laplacian chaos,0.01,0.02,0.0241353681333576,0.040137987855644,-0.01,-0.0160026197222864,Better
+1,NoTopologyGate,4,ER,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.01,2.22044604925031e-16,0.014688035821498,-0.01,-0.014688035821497778,Better
+1,NoTopologyGate,4,ER,66,Independent chaos,Centrality-localized chaos,0.0,0.01,-2.22044604925031e-16,0.0169177322373306,-0.01,-0.016917732237330823,Better
+1,NoTopologyGate,4,ER,66,Independent chaos,Temporal-burst chaos,0.0,0.01,3.33066907387547e-16,0.0143270485505643,-0.01,-0.014327048550563966,Better
+1,NoTopologyGate,4,ER,66,Independent chaos,Signed-dual-lobe chaos,0.03,0.03,0.063783263752077,0.0648413478746926,0.0,-0.001058084122615599,Better
+1,NoTopologyGate,4,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.01,0.0,0.02,-0.01,-0.02,Better
+1,NoTopologyGate,4,ER,66,Cluster-Laplacian chaos,Independent chaos,0.01,0.02,0.014447205958417,0.030999302406744,-0.01,-0.016552096448327,Better
+1,NoTopologyGate,4,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.01,1.45439216225896e-14,0.0241353681333576,-0.01,-0.024135368133343056,Better
+1,NoTopologyGate,4,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.01,2.22044604925031e-16,0.0201843777531486,-0.01,-0.020184377753148377,Better
+1,NoTopologyGate,4,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.01,-2.22044604925031e-16,0.0181415102590474,-0.01,-0.018141510259047623,Better
+1,NoTopologyGate,4,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.01,3.33066907387547e-16,0.0181076905791152,-0.01,-0.018107690579114866,Better
+1,NoTopologyGate,4,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.03,7.7715611723761e-16,0.063783263752077,-0.03,-0.06378326375207623,Better
+1,NoTopologyGate,4,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,4,WS,66,Independent chaos,Independent chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+1,NoTopologyGate,4,WS,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,5.10702591327572e-15,5.10702591327572e-15,0.0,0.0,Same
+1,NoTopologyGate,4,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+1,NoTopologyGate,4,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+1,NoTopologyGate,4,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+1,NoTopologyGate,4,WS,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+1,NoTopologyGate,4,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,4,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+1,NoTopologyGate,4,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,5.10702591327572e-15,5.10702591327572e-15,0.0,0.0,Same
+1,NoTopologyGate,4,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+1,NoTopologyGate,4,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+1,NoTopologyGate,4,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+1,NoTopologyGate,4,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+1,NoTopologyGate,4,BA,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+1,NoTopologyGate,4,BA,66,Independent chaos,Independent chaos,0.01,0.01,0.0139923090706475,0.0139923090706475,0.0,0.0,Same
+1,NoTopologyGate,4,BA,66,Independent chaos,Cluster-Laplacian chaos,0.02,0.02,0.0424603306518305,0.0424603306518305,0.0,0.0,Same
+1,NoTopologyGate,4,BA,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.0156514533108202,0.0156514533108202,0.0,0.0,Same
+1,NoTopologyGate,4,BA,66,Independent chaos,Centrality-localized chaos,0.01,0.01,0.0156401838370173,0.0156401838370173,0.0,0.0,Same
+1,NoTopologyGate,4,BA,66,Independent chaos,Temporal-burst chaos,0.01,0.01,0.0152873861451992,0.0152873861451992,0.0,0.0,Same
+1,NoTopologyGate,4,BA,66,Independent chaos,Signed-dual-lobe chaos,0.02,0.02,0.0427900440402048,0.0427900440402048,0.0,0.0,Same
+1,NoTopologyGate,4,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,4,BA,66,Cluster-Laplacian chaos,Independent chaos,0.04,0.04,0.0808407843831046,0.0808407843831046,0.0,0.0,Same
+1,NoTopologyGate,4,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.35447209004269e-14,1.35447209004269e-14,0.0,0.0,Same
+1,NoTopologyGate,4,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+1,NoTopologyGate,4,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.01,0.01,0.0241830737217117,0.0241830737217117,0.0,0.0,Same
+1,NoTopologyGate,4,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.0443485011194631,0.0443485011194631,0.0,0.0,Same
+1,NoTopologyGate,4,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+1,NoTopologyGate,5,ER,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,5,ER,66,Independent chaos,Independent chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+1,NoTopologyGate,5,ER,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.48769885299771e-14,1.48769885299771e-14,0.0,0.0,Same
+1,NoTopologyGate,5,ER,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+1,NoTopologyGate,5,ER,66,Independent chaos,Centrality-localized chaos,0.0,0.0,1.88737914186277e-15,1.88737914186277e-15,0.0,0.0,Same
+1,NoTopologyGate,5,ER,66,Independent chaos,Temporal-burst chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+1,NoTopologyGate,5,ER,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+1,NoTopologyGate,5,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,5,ER,66,Cluster-Laplacian chaos,Independent chaos,0.08,0.08,0.174326374027387,0.174326374027387,0.0,0.0,Same
+1,NoTopologyGate,5,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.48769885299771e-14,1.48769885299771e-14,0.0,0.0,Same
+1,NoTopologyGate,5,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.01,0.01,0.0222530126167928,0.0222530126167928,0.0,0.0,Same
+1,NoTopologyGate,5,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.01,0.01,0.0217245581172991,0.0217245581172991,0.0,0.0,Same
+1,NoTopologyGate,5,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.0406898435397277,0.0406898435397277,0.0,0.0,Same
+1,NoTopologyGate,5,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+1,NoTopologyGate,5,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,5,WS,66,Independent chaos,Independent chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,5,WS,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+1,NoTopologyGate,5,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+1,NoTopologyGate,5,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+1,NoTopologyGate,5,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+1,NoTopologyGate,5,WS,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,5,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,5,WS,66,Cluster-Laplacian chaos,Independent chaos,0.03,0.03,0.057684061159286,0.057684061159286,0.0,0.0,Same
+1,NoTopologyGate,5,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+1,NoTopologyGate,5,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+1,NoTopologyGate,5,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.03,0.03,0.0579767092436511,0.0579767092436511,0.0,0.0,Same
+1,NoTopologyGate,5,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+1,NoTopologyGate,5,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,5,BA,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,5,BA,66,Independent chaos,Independent chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+1,NoTopologyGate,5,BA,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.65423230669148e-14,1.65423230669148e-14,0.0,0.0,Same
+1,NoTopologyGate,5,BA,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+1,NoTopologyGate,5,BA,66,Independent chaos,Centrality-localized chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+1,NoTopologyGate,5,BA,66,Independent chaos,Temporal-burst chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+1,NoTopologyGate,5,BA,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+1,NoTopologyGate,5,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,5,BA,66,Cluster-Laplacian chaos,Independent chaos,0.03,0.03,0.0522972950462841,0.0522972950462841,0.0,0.0,Same
+1,NoTopologyGate,5,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.65423230669148e-14,1.65423230669148e-14,0.0,0.0,Same
+1,NoTopologyGate,5,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+1,NoTopologyGate,5,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+1,NoTopologyGate,5,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.03,0.03,0.0552411396717982,0.0552411396717982,0.0,0.0,Same
+1,NoTopologyGate,5,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+1,NoTopologyGate,6,ER,66,Independent chaos,Neutral unit OD,0.0,0.01,0.0,0.02,-0.01,-0.02,Better
+1,NoTopologyGate,6,ER,66,Independent chaos,Independent chaos,0.0,0.01,-6.66133814775094e-16,0.0225948088723646,-0.01,-0.022594808872365268,Better
+1,NoTopologyGate,6,ER,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.01,1.57651669496772e-14,0.0185513556630297,-0.01,-0.018551355663013934,Better
+1,NoTopologyGate,6,ER,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.01,2.22044604925031e-16,0.0207889733077851,-0.01,-0.020788973307784876,Better
+1,NoTopologyGate,6,ER,66,Independent chaos,Centrality-localized chaos,0.0,0.01,-1.33226762955019e-15,0.0215106388750299,-0.01,-0.021510638875031234,Better
+1,NoTopologyGate,6,ER,66,Independent chaos,Temporal-burst chaos,0.0,0.01,3.33066907387547e-16,0.0219018387141842,-0.01,-0.021901838714183868,Better
+1,NoTopologyGate,6,ER,66,Independent chaos,Signed-dual-lobe chaos,0.06,0.06,0.164230496741403,0.156857715574266,0.0,0.007372781167136994,Worse
+1,NoTopologyGate,6,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,6,ER,66,Cluster-Laplacian chaos,Independent chaos,0.01,0.01,0.0225948088723646,0.0225948088723646,0.0,0.0,Same
+1,NoTopologyGate,6,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.57651669496772e-14,1.57651669496772e-14,0.0,0.0,Same
+1,NoTopologyGate,6,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,2.22044604925031e-16,2.22044604925031e-16,0.0,0.0,Same
+1,NoTopologyGate,6,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-1.33226762955019e-15,-1.33226762955019e-15,0.0,0.0,Same
+1,NoTopologyGate,6,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+1,NoTopologyGate,6,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.12,0.06,0.287641886336475,0.164230496741404,0.06,0.12341138959507097,Worse
+1,NoTopologyGate,6,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,6,WS,66,Independent chaos,Independent chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+1,NoTopologyGate,6,WS,66,Independent chaos,Cluster-Laplacian chaos,0.53,0.53,0.855602510241959,0.855602510241959,0.0,0.0,Same
+1,NoTopologyGate,6,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+1,NoTopologyGate,6,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+1,NoTopologyGate,6,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,6,WS,66,Independent chaos,Signed-dual-lobe chaos,0.39,0.39,0.680574924286412,0.680574924286412,0.0,0.0,Same
+1,NoTopologyGate,6,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,6,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+1,NoTopologyGate,6,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,-2.88657986402541e-15,-2.88657986402541e-15,0.0,0.0,Same
+1,NoTopologyGate,6,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+1,NoTopologyGate,6,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+1,NoTopologyGate,6,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,6,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,-1.11022302462516e-15,-1.11022302462516e-15,0.0,0.0,Same
+1,NoTopologyGate,6,BA,66,Independent chaos,Neutral unit OD,0.04,0.04,0.0979797979797979,0.0979797979797979,0.0,0.0,Same
+1,NoTopologyGate,6,BA,66,Independent chaos,Independent chaos,0.03,0.03,0.0827932253679237,0.0827932253679237,0.0,0.0,Same
+1,NoTopologyGate,6,BA,66,Independent chaos,Cluster-Laplacian chaos,0.03,0.03,0.0812781079084732,0.0812781079084732,0.0,0.0,Same
+1,NoTopologyGate,6,BA,66,Independent chaos,Mixed independent-cluster chaos,0.03,0.03,0.0824770420457984,0.0824770420457984,0.0,0.0,Same
+1,NoTopologyGate,6,BA,66,Independent chaos,Centrality-localized chaos,0.03,0.03,0.0818900246219,0.0818900246219,0.0,0.0,Same
+1,NoTopologyGate,6,BA,66,Independent chaos,Temporal-burst chaos,0.03,0.03,0.0815005470330983,0.0815005470330983,0.0,0.0,Same
+1,NoTopologyGate,6,BA,66,Independent chaos,Signed-dual-lobe chaos,0.05,0.05,0.116948798773325,0.116948798773325,0.0,0.0,Same
+1,NoTopologyGate,6,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+1,NoTopologyGate,6,BA,66,Cluster-Laplacian chaos,Independent chaos,0.08,0.08,0.167497569755718,0.167497569755718,0.0,0.0,Same
+1,NoTopologyGate,6,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.46549439250521e-14,1.46549439250521e-14,0.0,0.0,Same
+1,NoTopologyGate,6,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+1,NoTopologyGate,6,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.03,0.03,0.0818900246219,0.0818900246219,0.0,0.0,Same
+1,NoTopologyGate,6,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.043603584383322,0.043603584383322,0.0,0.0,Same
+1,NoTopologyGate,6,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.01,0.01,0.0210757106645799,0.0210757106645799,0.0,0.0,Same
+2,AlwaysDeferred,2,ER,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+2,AlwaysDeferred,2,ER,66,Independent chaos,Independent chaos,0.04,0.04,0.1085746421406,0.1085746421406,0.0,0.0,Same
+2,AlwaysDeferred,2,ER,66,Independent chaos,Cluster-Laplacian chaos,0.02,0.02,0.0424603306518302,0.0424603306518302,0.0,0.0,Same
+2,AlwaysDeferred,2,ER,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.020788973307786,0.020788973307786,0.0,0.0,Same
+2,AlwaysDeferred,2,ER,66,Independent chaos,Centrality-localized chaos,0.02,0.02,0.0446938736150604,0.0446938736150604,0.0,0.0,Same
+2,AlwaysDeferred,2,ER,66,Independent chaos,Temporal-burst chaos,0.02,0.02,0.0436594630887505,0.0436594630887505,0.0,0.0,Same
+2,AlwaysDeferred,2,ER,66,Independent chaos,Signed-dual-lobe chaos,0.1,0.1,0.250998999309208,0.250998999309208,0.0,0.0,Same
+2,AlwaysDeferred,2,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.2,0.2,0.453535353535354,0.453535353535354,0.0,0.0,Same
+2,AlwaysDeferred,2,ER,66,Cluster-Laplacian chaos,Independent chaos,0.24,0.24,0.452756271503747,0.452756271503747,0.0,0.0,Same
+2,AlwaysDeferred,2,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.26,0.26,0.570123276447631,0.570123276447631,0.0,0.0,Same
+2,AlwaysDeferred,2,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.35,0.35,0.67395317089399,0.67395317089399,0.0,0.0,Same
+2,AlwaysDeferred,2,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.17,0.17,0.313377764201973,0.313377764201973,0.0,0.0,Same
+2,AlwaysDeferred,2,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.13,0.13,0.24007952031149,0.24007952031149,0.0,0.0,Same
+2,AlwaysDeferred,2,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.19,0.19,0.436464972344274,0.436464972344274,0.0,0.0,Same
+2,AlwaysDeferred,2,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+2,AlwaysDeferred,2,WS,66,Independent chaos,Independent chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+2,AlwaysDeferred,2,WS,66,Independent chaos,Cluster-Laplacian chaos,0.14,0.14,0.298825435123917,0.300431722719385,0.0,-0.0016062875954679923,Better
+2,AlwaysDeferred,2,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+2,AlwaysDeferred,2,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+2,AlwaysDeferred,2,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+2,AlwaysDeferred,2,WS,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+2,AlwaysDeferred,2,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.02,0.0,0.0397979797979798,0.0,0.02,0.0397979797979798,Worse
+2,AlwaysDeferred,2,WS,66,Cluster-Laplacian chaos,Independent chaos,0.02,0.0,0.0380070554222476,-4.44089209850063e-16,0.02,0.03800705542224805,Worse
+2,AlwaysDeferred,2,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.14,0.0,0.298825435123917,1.06581410364015e-14,0.14,0.29882543512390636,Worse
+2,AlwaysDeferred,2,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.11,0.0,0.26488501378087,-2.22044604925031e-16,0.11,0.2648850137808702,Worse
+2,AlwaysDeferred,2,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.02,0.0,0.0386950993278548,7.7715611723761e-16,0.02,0.038695099327854025,Worse
+2,AlwaysDeferred,2,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.0,0.0385659015821236,3.33066907387547e-16,0.02,0.038565901582123266,Worse
+2,AlwaysDeferred,2,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.17,0.0,0.33718350577229,0.0,0.17,0.33718350577229,Worse
+2,AlwaysDeferred,2,BA,66,Independent chaos,Neutral unit OD,0.07,0.0,0.135757575757576,0.0,0.07,0.135757575757576,Worse
+2,AlwaysDeferred,2,BA,66,Independent chaos,Independent chaos,0.07,0.0,0.11763733639531,-6.66133814775094e-16,0.07,0.11763733639531067,Worse
+2,AlwaysDeferred,2,BA,66,Independent chaos,Cluster-Laplacian chaos,0.08,0.01,0.137991387542375,0.0241353681333578,0.07,0.1138560194090172,Worse
+2,AlwaysDeferred,2,BA,66,Independent chaos,Mixed independent-cluster chaos,0.07,0.0,0.114185845829982,5.55111512312578e-16,0.07,0.11418584582998144,Worse
+2,AlwaysDeferred,2,BA,66,Independent chaos,Centrality-localized chaos,0.07,0.0,0.121991225059761,7.7715611723761e-16,0.07,0.12199122505976022,Worse
+2,AlwaysDeferred,2,BA,66,Independent chaos,Temporal-burst chaos,0.07,0.0,0.11849955544615,1.33226762955019e-15,0.07,0.11849955544614867,Worse
+2,AlwaysDeferred,2,BA,66,Independent chaos,Signed-dual-lobe chaos,0.08,0.01,0.157597614514066,0.0262593756503213,0.07,0.1313382388637447,Worse
+2,AlwaysDeferred,2,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.01,0.0,0.02,0.0,0.01,0.02,Worse
+2,AlwaysDeferred,2,BA,66,Cluster-Laplacian chaos,Independent chaos,0.08,0.07,0.130480853181267,0.11763733639531,0.009999999999999995,0.012843516785957007,Worse
+2,AlwaysDeferred,2,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.01,0.0,0.0241353681333578,1.57651669496772e-14,0.01,0.024135368133342036,Worse
+2,AlwaysDeferred,2,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.01,0.0,0.0184007876282235,5.55111512312578e-16,0.01,0.018400787628222944,Worse
+2,AlwaysDeferred,2,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.03,0.02,0.0535002201087681,0.0385572713456694,0.009999999999999998,0.0149429487630987,Worse
+2,AlwaysDeferred,2,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.03,0.02,0.0543368600619721,0.0381188950312817,0.009999999999999998,0.016217965030690402,Worse
+2,AlwaysDeferred,2,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.01,0.0,0.0262593756503213,3.33066907387547e-16,0.01,0.026259375650320965,Worse
+2,AlwaysDeferred,3,ER,66,Independent chaos,Neutral unit OD,0.02,0.02,0.0397979797979798,0.0397979797979798,0.0,0.0,Same
+2,AlwaysDeferred,3,ER,66,Independent chaos,Independent chaos,0.03,0.03,0.0529690166525489,0.0529690166525489,0.0,0.0,Same
+2,AlwaysDeferred,3,ER,66,Independent chaos,Cluster-Laplacian chaos,0.02,0.02,0.0346000934955033,0.0346000934955033,0.0,0.0,Same
+2,AlwaysDeferred,3,ER,66,Independent chaos,Mixed independent-cluster chaos,0.02,0.02,0.0350301436453959,0.0350301436453959,0.0,0.0,Same
+2,AlwaysDeferred,3,ER,66,Independent chaos,Centrality-localized chaos,0.03,0.03,0.0540254703612936,0.0540254703612936,0.0,0.0,Same
+2,AlwaysDeferred,3,ER,66,Independent chaos,Temporal-burst chaos,0.02,0.02,0.0378014136666026,0.0378014136666026,0.0,0.0,Same
+2,AlwaysDeferred,3,ER,66,Independent chaos,Signed-dual-lobe chaos,0.02,0.02,0.0360688755539965,0.0360688755539965,0.0,0.0,Same
+2,AlwaysDeferred,3,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+2,AlwaysDeferred,3,ER,66,Cluster-Laplacian chaos,Independent chaos,0.03,0.03,0.0529690166525489,0.0529690166525489,0.0,0.0,Same
+2,AlwaysDeferred,3,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.57651669496772e-14,1.57651669496772e-14,0.0,0.0,Same
+2,AlwaysDeferred,3,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+2,AlwaysDeferred,3,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+2,AlwaysDeferred,3,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.01,0.01,0.0231520672320717,0.0231520672320717,0.0,0.0,Same
+2,AlwaysDeferred,3,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+2,AlwaysDeferred,3,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+2,AlwaysDeferred,3,WS,66,Independent chaos,Independent chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+2,AlwaysDeferred,3,WS,66,Independent chaos,Cluster-Laplacian chaos,0.06,0.49,0.140381508307528,0.858364425161268,-0.43,-0.7179829168537399,Better
+2,AlwaysDeferred,3,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+2,AlwaysDeferred,3,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+2,AlwaysDeferred,3,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+2,AlwaysDeferred,3,WS,66,Independent chaos,Signed-dual-lobe chaos,0.05,0.05,0.115424463084916,0.115424463084916,0.0,0.0,Same
+2,AlwaysDeferred,3,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.02,0.0,0.0397979797979798,0.0,0.02,0.0397979797979798,Worse
+2,AlwaysDeferred,3,WS,66,Cluster-Laplacian chaos,Independent chaos,0.02,0.0,0.0359357914029816,8.88178419700125e-16,0.02,0.03593579140298071,Worse
+2,AlwaysDeferred,3,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.06,0.0,0.140381508307528,9.88098491916389e-15,0.06,0.1403815083075181,Worse
+2,AlwaysDeferred,3,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.02,0.0,0.041785441383177,-2.22044604925031e-16,0.02,0.04178544138317722,Worse
+2,AlwaysDeferred,3,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.02,0.0,0.037072237091679,7.7715611723761e-16,0.02,0.03707223709167822,Worse
+2,AlwaysDeferred,3,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.0,0.0374807112226121,-4.44089209850063e-16,0.02,0.037480711222612546,Worse
+2,AlwaysDeferred,3,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.05,0.05,0.115424463084916,0.115424463084916,0.0,0.0,Same
+2,AlwaysDeferred,3,BA,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+2,AlwaysDeferred,3,BA,66,Independent chaos,Independent chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+2,AlwaysDeferred,3,BA,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+2,AlwaysDeferred,3,BA,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+2,AlwaysDeferred,3,BA,66,Independent chaos,Centrality-localized chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+2,AlwaysDeferred,3,BA,66,Independent chaos,Temporal-burst chaos,0.0,0.0,2.22044604925031e-16,2.22044604925031e-16,0.0,0.0,Same
+2,AlwaysDeferred,3,BA,66,Independent chaos,Signed-dual-lobe chaos,0.01,0.01,0.0232243432246462,0.0232243432246462,0.0,0.0,Same
+2,AlwaysDeferred,3,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+2,AlwaysDeferred,3,BA,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+2,AlwaysDeferred,3,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+2,AlwaysDeferred,3,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+2,AlwaysDeferred,3,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+2,AlwaysDeferred,3,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,2.22044604925031e-16,2.22044604925031e-16,0.0,0.0,Same
+2,AlwaysDeferred,3,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.01,0.0,0.0232243432246462,3.33066907387547e-16,0.01,0.023224343224645866,Worse
+2,AlwaysDeferred,4,ER,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+2,AlwaysDeferred,4,ER,66,Independent chaos,Independent chaos,0.01,0.01,0.014447205958417,0.014447205958417,0.0,0.0,Same
+2,AlwaysDeferred,4,ER,66,Independent chaos,Cluster-Laplacian chaos,0.02,0.02,0.040137987855644,0.040137987855644,0.0,0.0,Same
+2,AlwaysDeferred,4,ER,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.014688035821498,0.014688035821498,0.0,0.0,Same
+2,AlwaysDeferred,4,ER,66,Independent chaos,Centrality-localized chaos,0.01,0.01,0.0169177322373306,0.0169177322373306,0.0,0.0,Same
+2,AlwaysDeferred,4,ER,66,Independent chaos,Temporal-burst chaos,0.01,0.01,0.0143270485505643,0.0143270485505643,0.0,0.0,Same
+2,AlwaysDeferred,4,ER,66,Independent chaos,Signed-dual-lobe chaos,0.03,0.03,0.0648413478746926,0.0648413478746926,0.0,0.0,Same
+2,AlwaysDeferred,4,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+2,AlwaysDeferred,4,ER,66,Cluster-Laplacian chaos,Independent chaos,0.02,0.02,0.030999302406744,0.030999302406744,0.0,0.0,Same
+2,AlwaysDeferred,4,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.01,0.01,0.0241353681333576,0.0241353681333576,0.0,0.0,Same
+2,AlwaysDeferred,4,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.01,0.01,0.0201843777531486,0.0201843777531486,0.0,0.0,Same
+2,AlwaysDeferred,4,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.01,0.01,0.0181415102590474,0.0181415102590474,0.0,0.0,Same
+2,AlwaysDeferred,4,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.01,0.01,0.0181076905791152,0.0181076905791152,0.0,0.0,Same
+2,AlwaysDeferred,4,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.03,0.03,0.063783263752077,0.063783263752077,0.0,0.0,Same
+2,AlwaysDeferred,4,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+2,AlwaysDeferred,4,WS,66,Independent chaos,Independent chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+2,AlwaysDeferred,4,WS,66,Independent chaos,Cluster-Laplacian chaos,0.01,0.0,0.0241353681333478,5.10702591327572e-15,0.01,0.024135368133342692,Worse
+2,AlwaysDeferred,4,WS,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.0,0.0226031904867764,7.7715611723761e-16,0.01,0.022603190486775622,Worse
+2,AlwaysDeferred,4,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+2,AlwaysDeferred,4,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+2,AlwaysDeferred,4,WS,66,Independent chaos,Signed-dual-lobe chaos,0.01,0.0,0.021995570056294,-6.66133814775094e-16,0.01,0.021995570056294666,Worse
+2,AlwaysDeferred,4,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.01,0.0,0.02,0.0,0.01,0.02,Worse
+2,AlwaysDeferred,4,WS,66,Cluster-Laplacian chaos,Independent chaos,0.01,0.0,0.0207348968561958,5.55111512312578e-16,0.01,0.020734896856195246,Worse
+2,AlwaysDeferred,4,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.01,0.0,0.0241353681333478,5.10702591327572e-15,0.01,0.024135368133342692,Worse
+2,AlwaysDeferred,4,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.01,0.0,0.0226031904867764,7.7715611723761e-16,0.01,0.022603190486775622,Worse
+2,AlwaysDeferred,4,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.01,0.0,0.0203627669991553,-6.66133814775094e-16,0.01,0.020362766999155967,Worse
+2,AlwaysDeferred,4,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.01,0.0,0.0202380654237431,8.88178419700125e-16,0.01,0.02023806542374221,Worse
+2,AlwaysDeferred,4,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.01,0.0,0.021995570056294,-6.66133814775094e-16,0.01,0.021995570056294666,Worse
+2,AlwaysDeferred,4,BA,66,Independent chaos,Neutral unit OD,0.04,0.01,0.0787878787878787,0.02,0.03,0.058787878787878695,Worse
+2,AlwaysDeferred,4,BA,66,Independent chaos,Independent chaos,0.04,0.01,0.0808407843831046,0.0139923090706475,0.03,0.0668484753124571,Worse
+2,AlwaysDeferred,4,BA,66,Independent chaos,Cluster-Laplacian chaos,0.05,0.02,0.0990562485437528,0.0424603306518305,0.030000000000000002,0.05659591789192231,Worse
+2,AlwaysDeferred,4,BA,66,Independent chaos,Mixed independent-cluster chaos,0.04,0.01,0.0784761458369517,0.0156514533108202,0.03,0.0628246925261315,Worse
+2,AlwaysDeferred,4,BA,66,Independent chaos,Centrality-localized chaos,0.04,0.01,0.0800826782773771,0.0156401838370173,0.03,0.0644424944403598,Worse
+2,AlwaysDeferred,4,BA,66,Independent chaos,Temporal-burst chaos,0.04,0.01,0.080798305485525,0.0152873861451992,0.03,0.0655109193403258,Worse
+2,AlwaysDeferred,4,BA,66,Independent chaos,Signed-dual-lobe chaos,0.05,0.02,0.0947819852010732,0.0427900440402048,0.030000000000000002,0.0519919411608684,Worse
+2,AlwaysDeferred,4,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.01,0.0,0.02,0.0,0.01,0.02,Worse
+2,AlwaysDeferred,4,BA,66,Cluster-Laplacian chaos,Independent chaos,0.05,0.04,0.102747649391885,0.0808407843831046,0.010000000000000002,0.02190686500878039,Worse
+2,AlwaysDeferred,4,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.01,0.0,0.0241353681333559,1.35447209004269e-14,0.01,0.024135368133342355,Worse
+2,AlwaysDeferred,4,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.01,0.0,0.0238681584430481,3.33066907387547e-16,0.01,0.023868158443047766,Worse
+2,AlwaysDeferred,4,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.02,0.01,0.0459092458583803,0.0241830737217117,0.01,0.0217261721366686,Worse
+2,AlwaysDeferred,4,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.03,0.02,0.0652191219005682,0.0443485011194631,0.009999999999999998,0.020870620781105097,Worse
+2,AlwaysDeferred,4,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.01,0.0,0.0227088878473789,3.33066907387547e-16,0.01,0.022708887847378567,Worse
+2,AlwaysDeferred,5,ER,66,Independent chaos,Neutral unit OD,0.07,0.0,0.135757575757576,0.0,0.07,0.135757575757576,Worse
+2,AlwaysDeferred,5,ER,66,Independent chaos,Independent chaos,0.08,0.0,0.174326374027387,-6.66133814775094e-16,0.08,0.17432637402738765,Worse
+2,AlwaysDeferred,5,ER,66,Independent chaos,Cluster-Laplacian chaos,0.07,0.0,0.124602221368076,1.48769885299771e-14,0.07,0.12460222136806112,Worse
+2,AlwaysDeferred,5,ER,66,Independent chaos,Mixed independent-cluster chaos,0.07,0.0,0.141290507597732,3.33066907387547e-16,0.07,0.14129050759773168,Worse
+2,AlwaysDeferred,5,ER,66,Independent chaos,Centrality-localized chaos,0.07,0.0,0.148013563823639,1.88737914186277e-15,0.07,0.14801356382363712,Worse
+2,AlwaysDeferred,5,ER,66,Independent chaos,Temporal-burst chaos,0.07,0.0,0.151346658866393,1.11022302462516e-15,0.07,0.1513466588663919,Worse
+2,AlwaysDeferred,5,ER,66,Independent chaos,Signed-dual-lobe chaos,0.07,0.0,0.119624508418235,5.55111512312578e-16,0.07,0.11962450841823445,Worse
+2,AlwaysDeferred,5,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+2,AlwaysDeferred,5,ER,66,Cluster-Laplacian chaos,Independent chaos,0.08,0.08,0.174326374027387,0.174326374027387,0.0,0.0,Same
+2,AlwaysDeferred,5,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.48769885299771e-14,1.48769885299771e-14,0.0,0.0,Same
+2,AlwaysDeferred,5,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.01,0.01,0.0222530126167928,0.0222530126167928,0.0,0.0,Same
+2,AlwaysDeferred,5,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.01,0.01,0.0217245581172991,0.0217245581172991,0.0,0.0,Same
+2,AlwaysDeferred,5,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.0406898435397277,0.0406898435397277,0.0,0.0,Same
+2,AlwaysDeferred,5,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+2,AlwaysDeferred,5,WS,66,Independent chaos,Neutral unit OD,0.01,0.0,0.02,0.0,0.01,0.02,Worse
+2,AlwaysDeferred,5,WS,66,Independent chaos,Independent chaos,0.03,0.0,0.057684061159286,0.0,0.03,0.057684061159286,Worse
+2,AlwaysDeferred,5,WS,66,Independent chaos,Cluster-Laplacian chaos,0.01,0.0,0.0162000828814238,1.28785870856518e-14,0.01,0.01620008288141092,Worse
+2,AlwaysDeferred,5,WS,66,Independent chaos,Mixed independent-cluster chaos,0.03,0.0,0.052509190962753,-2.22044604925031e-16,0.03,0.05250919096275322,Worse
+2,AlwaysDeferred,5,WS,66,Independent chaos,Centrality-localized chaos,0.03,0.0,0.0579767092436513,7.7715611723761e-16,0.03,0.057976709243650525,Worse
+2,AlwaysDeferred,5,WS,66,Independent chaos,Temporal-burst chaos,0.03,0.0,0.0575371538846028,1.11022302462516e-15,0.03,0.05753715388460169,Worse
+2,AlwaysDeferred,5,WS,66,Independent chaos,Signed-dual-lobe chaos,0.01,0.0,0.021092193451669,0.0,0.01,0.021092193451669,Worse
+2,AlwaysDeferred,5,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+2,AlwaysDeferred,5,WS,66,Cluster-Laplacian chaos,Independent chaos,0.03,0.03,0.057684061159286,0.057684061159286,0.0,0.0,Same
+2,AlwaysDeferred,5,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+2,AlwaysDeferred,5,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+2,AlwaysDeferred,5,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.03,0.03,0.0579767092436513,0.0579767092436511,0.0,2.0122792321330962e-16,Same
+2,AlwaysDeferred,5,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+2,AlwaysDeferred,5,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+2,AlwaysDeferred,5,BA,66,Independent chaos,Neutral unit OD,0.03,0.0,0.0593939393939394,0.0,0.03,0.0593939393939394,Worse
+2,AlwaysDeferred,5,BA,66,Independent chaos,Independent chaos,0.04,0.0,0.0716488159918163,-6.66133814775094e-16,0.04,0.07164881599181697,Worse
+2,AlwaysDeferred,5,BA,66,Independent chaos,Cluster-Laplacian chaos,0.03,0.0,0.0660739256078005,1.65423230669148e-14,0.03,0.06607392560778395,Worse
+2,AlwaysDeferred,5,BA,66,Independent chaos,Mixed independent-cluster chaos,0.04,0.0,0.0801013776701881,5.55111512312578e-16,0.04,0.08010137767018755,Worse
+2,AlwaysDeferred,5,BA,66,Independent chaos,Centrality-localized chaos,0.04,0.0,0.0742423761648755,-4.44089209850063e-16,0.04,0.07424237616487595,Worse
+2,AlwaysDeferred,5,BA,66,Independent chaos,Temporal-burst chaos,0.04,0.0,0.0744970388757356,7.7715611723761e-16,0.04,0.07449703887573482,Worse
+2,AlwaysDeferred,5,BA,66,Independent chaos,Signed-dual-lobe chaos,0.07,0.0,0.16512685167107,5.55111512312578e-16,0.07,0.16512685167106944,Worse
+2,AlwaysDeferred,5,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.01,0.0,0.02,0.0,0.01,0.02,Worse
+2,AlwaysDeferred,5,BA,66,Cluster-Laplacian chaos,Independent chaos,0.04,0.03,0.0716488159918163,0.0522972950462841,0.010000000000000002,0.019351520945532198,Worse
+2,AlwaysDeferred,5,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.01,0.0,0.0185513556630306,1.65423230669148e-14,0.01,0.01855135566301406,Worse
+2,AlwaysDeferred,5,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.01,0.0,0.0191659703885176,5.55111512312578e-16,0.01,0.019165970388517046,Worse
+2,AlwaysDeferred,5,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.01,0.0,0.0199082444153229,-4.44089209850063e-16,0.01,0.019908244415323344,Worse
+2,AlwaysDeferred,5,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.04,0.03,0.0744970388757356,0.0552411396717982,0.010000000000000002,0.019255899203937395,Worse
+2,AlwaysDeferred,5,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.01,0.0,0.0195333303531245,5.55111512312578e-16,0.01,0.019533330353123945,Worse
+2,AlwaysDeferred,6,ER,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+2,AlwaysDeferred,6,ER,66,Independent chaos,Independent chaos,0.01,0.01,0.0225948088723646,0.0225948088723646,0.0,0.0,Same
+2,AlwaysDeferred,6,ER,66,Independent chaos,Cluster-Laplacian chaos,0.01,0.01,0.0185513556630297,0.0185513556630297,0.0,0.0,Same
+2,AlwaysDeferred,6,ER,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.0207889733077851,0.0207889733077851,0.0,0.0,Same
+2,AlwaysDeferred,6,ER,66,Independent chaos,Centrality-localized chaos,0.01,0.01,0.0215106388750299,0.0215106388750299,0.0,0.0,Same
+2,AlwaysDeferred,6,ER,66,Independent chaos,Temporal-burst chaos,0.01,0.01,0.0219018387141842,0.0219018387141842,0.0,0.0,Same
+2,AlwaysDeferred,6,ER,66,Independent chaos,Signed-dual-lobe chaos,0.06,0.06,0.156857715574266,0.156857715574266,0.0,0.0,Same
+2,AlwaysDeferred,6,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+2,AlwaysDeferred,6,ER,66,Cluster-Laplacian chaos,Independent chaos,0.01,0.01,0.0225948088723646,0.0225948088723646,0.0,0.0,Same
+2,AlwaysDeferred,6,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.57651669496772e-14,1.57651669496772e-14,0.0,0.0,Same
+2,AlwaysDeferred,6,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,2.22044604925031e-16,2.22044604925031e-16,0.0,0.0,Same
+2,AlwaysDeferred,6,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-1.33226762955019e-15,-1.33226762955019e-15,0.0,0.0,Same
+2,AlwaysDeferred,6,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+2,AlwaysDeferred,6,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.06,0.06,0.164230496741404,0.164230496741404,0.0,0.0,Same
+2,AlwaysDeferred,6,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+2,AlwaysDeferred,6,WS,66,Independent chaos,Independent chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+2,AlwaysDeferred,6,WS,66,Independent chaos,Cluster-Laplacian chaos,0.52,0.53,0.845307838465871,0.855602510241959,-0.010000000000000009,-0.010294671776088005,Better
+2,AlwaysDeferred,6,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+2,AlwaysDeferred,6,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+2,AlwaysDeferred,6,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+2,AlwaysDeferred,6,WS,66,Independent chaos,Signed-dual-lobe chaos,0.39,0.39,0.680574924286412,0.680574924286412,0.0,0.0,Same
+2,AlwaysDeferred,6,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.48,0.0,0.850504832131246,0.0,0.48,0.850504832131246,Worse
+2,AlwaysDeferred,6,WS,66,Cluster-Laplacian chaos,Independent chaos,0.52,0.0,0.871788996665849,3.33066907387547e-16,0.52,0.8717889966658486,Worse
+2,AlwaysDeferred,6,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.52,0.0,0.843936575787223,-2.88657986402541e-15,0.52,0.8439365757872259,Worse
+2,AlwaysDeferred,6,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.52,0.0,0.918976427609087,7.7715611723761e-16,0.52,0.9189764276090863,Worse
+2,AlwaysDeferred,6,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.44,0.0,0.858897983153822,-8.88178419700125e-16,0.44,0.8588979831538229,Worse
+2,AlwaysDeferred,6,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.11,0.0,0.201690631874038,0.0,0.11,0.201690631874038,Worse
+2,AlwaysDeferred,6,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.29,0.0,0.599388288918158,-1.11022302462516e-15,0.29,0.5993882889181591,Worse
+2,AlwaysDeferred,6,BA,66,Independent chaos,Neutral unit OD,0.08,0.04,0.172727272727273,0.0979797979797979,0.04,0.0747474747474751,Worse
+2,AlwaysDeferred,6,BA,66,Independent chaos,Independent chaos,0.08,0.03,0.167497569755718,0.0827932253679237,0.05,0.0847043443877943,Worse
+2,AlwaysDeferred,6,BA,66,Independent chaos,Cluster-Laplacian chaos,0.08,0.03,0.173766254055155,0.0812781079084732,0.05,0.0924881461466818,Worse
+2,AlwaysDeferred,6,BA,66,Independent chaos,Mixed independent-cluster chaos,0.08,0.03,0.170141804154573,0.0824770420457984,0.05,0.08766476210877461,Worse
+2,AlwaysDeferred,6,BA,66,Independent chaos,Centrality-localized chaos,0.08,0.03,0.167792558874356,0.0818900246219,0.05,0.08590253425245602,Worse
+2,AlwaysDeferred,6,BA,66,Independent chaos,Temporal-burst chaos,0.08,0.03,0.171123220618298,0.0815005470330983,0.05,0.0896226735851997,Worse
+2,AlwaysDeferred,6,BA,66,Independent chaos,Signed-dual-lobe chaos,0.08,0.05,0.171005379857029,0.116948798773325,0.03,0.054056581083703995,Worse
+2,AlwaysDeferred,6,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+2,AlwaysDeferred,6,BA,66,Cluster-Laplacian chaos,Independent chaos,0.08,0.08,0.167497569755718,0.167497569755718,0.0,0.0,Same
+2,AlwaysDeferred,6,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.46549439250521e-14,1.46549439250521e-14,0.0,0.0,Same
+2,AlwaysDeferred,6,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+2,AlwaysDeferred,6,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.03,0.03,0.0818900246219,0.0818900246219,0.0,0.0,Same
+2,AlwaysDeferred,6,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.043603584383322,0.043603584383322,0.0,0.0,Same
+2,AlwaysDeferred,6,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.01,0.01,0.0210757106645799,0.0210757106645799,0.0,0.0,Same
+3,NoEquivalenceBand,2,ER,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+3,NoEquivalenceBand,2,ER,66,Independent chaos,Independent chaos,0.04,0.04,0.1085746421406,0.1085746421406,0.0,0.0,Same
+3,NoEquivalenceBand,2,ER,66,Independent chaos,Cluster-Laplacian chaos,0.02,0.02,0.0424603306518302,0.0424603306518302,0.0,0.0,Same
+3,NoEquivalenceBand,2,ER,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.020788973307786,0.020788973307786,0.0,0.0,Same
+3,NoEquivalenceBand,2,ER,66,Independent chaos,Centrality-localized chaos,0.02,0.02,0.0446938736150604,0.0446938736150604,0.0,0.0,Same
+3,NoEquivalenceBand,2,ER,66,Independent chaos,Temporal-burst chaos,0.02,0.02,0.0436594630887505,0.0436594630887505,0.0,0.0,Same
+3,NoEquivalenceBand,2,ER,66,Independent chaos,Signed-dual-lobe chaos,0.1,0.1,0.250998999309208,0.250998999309208,0.0,0.0,Same
+3,NoEquivalenceBand,2,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.2,0.2,0.453535353535354,0.453535353535354,0.0,0.0,Same
+3,NoEquivalenceBand,2,ER,66,Cluster-Laplacian chaos,Independent chaos,0.24,0.24,0.452756271503747,0.452756271503747,0.0,0.0,Same
+3,NoEquivalenceBand,2,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.26,0.26,0.570123276447631,0.570123276447631,0.0,0.0,Same
+3,NoEquivalenceBand,2,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.35,0.35,0.67395317089399,0.67395317089399,0.0,0.0,Same
+3,NoEquivalenceBand,2,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.17,0.17,0.313377764201973,0.313377764201973,0.0,0.0,Same
+3,NoEquivalenceBand,2,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.13,0.13,0.24007952031149,0.24007952031149,0.0,0.0,Same
+3,NoEquivalenceBand,2,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.19,0.19,0.436464972344274,0.436464972344274,0.0,0.0,Same
+3,NoEquivalenceBand,2,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,2,WS,66,Independent chaos,Independent chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+3,NoEquivalenceBand,2,WS,66,Independent chaos,Cluster-Laplacian chaos,0.14,0.14,0.300431722719385,0.300431722719385,0.0,0.0,Same
+3,NoEquivalenceBand,2,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+3,NoEquivalenceBand,2,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+3,NoEquivalenceBand,2,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+3,NoEquivalenceBand,2,WS,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,2,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,2,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+3,NoEquivalenceBand,2,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.06581410364015e-14,1.06581410364015e-14,0.0,0.0,Same
+3,NoEquivalenceBand,2,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+3,NoEquivalenceBand,2,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+3,NoEquivalenceBand,2,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+3,NoEquivalenceBand,2,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,2,BA,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,2,BA,66,Independent chaos,Independent chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+3,NoEquivalenceBand,2,BA,66,Independent chaos,Cluster-Laplacian chaos,0.01,0.01,0.0241353681333578,0.0241353681333578,0.0,0.0,Same
+3,NoEquivalenceBand,2,BA,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+3,NoEquivalenceBand,2,BA,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+3,NoEquivalenceBand,2,BA,66,Independent chaos,Temporal-burst chaos,0.0,0.0,1.33226762955019e-15,1.33226762955019e-15,0.0,0.0,Same
+3,NoEquivalenceBand,2,BA,66,Independent chaos,Signed-dual-lobe chaos,0.01,0.01,0.0262593756503213,0.0262593756503213,0.0,0.0,Same
+3,NoEquivalenceBand,2,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,2,BA,66,Cluster-Laplacian chaos,Independent chaos,0.07,0.07,0.11763733639531,0.11763733639531,0.0,0.0,Same
+3,NoEquivalenceBand,2,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.57651669496772e-14,1.57651669496772e-14,0.0,0.0,Same
+3,NoEquivalenceBand,2,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+3,NoEquivalenceBand,2,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.02,0.02,0.0385572713456694,0.0385572713456694,0.0,0.0,Same
+3,NoEquivalenceBand,2,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.0381188950312817,0.0381188950312817,0.0,0.0,Same
+3,NoEquivalenceBand,2,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+3,NoEquivalenceBand,3,ER,66,Independent chaos,Neutral unit OD,0.02,0.02,0.0397979797979798,0.0397979797979798,0.0,0.0,Same
+3,NoEquivalenceBand,3,ER,66,Independent chaos,Independent chaos,0.03,0.03,0.0529690166525489,0.0529690166525489,0.0,0.0,Same
+3,NoEquivalenceBand,3,ER,66,Independent chaos,Cluster-Laplacian chaos,0.02,0.02,0.0346000934955033,0.0346000934955033,0.0,0.0,Same
+3,NoEquivalenceBand,3,ER,66,Independent chaos,Mixed independent-cluster chaos,0.02,0.02,0.0350301436453959,0.0350301436453959,0.0,0.0,Same
+3,NoEquivalenceBand,3,ER,66,Independent chaos,Centrality-localized chaos,0.03,0.03,0.0540254703612936,0.0540254703612936,0.0,0.0,Same
+3,NoEquivalenceBand,3,ER,66,Independent chaos,Temporal-burst chaos,0.02,0.02,0.0378014136666026,0.0378014136666026,0.0,0.0,Same
+3,NoEquivalenceBand,3,ER,66,Independent chaos,Signed-dual-lobe chaos,0.02,0.02,0.0360688755539965,0.0360688755539965,0.0,0.0,Same
+3,NoEquivalenceBand,3,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,3,ER,66,Cluster-Laplacian chaos,Independent chaos,0.03,0.03,0.0529690166525489,0.0529690166525489,0.0,0.0,Same
+3,NoEquivalenceBand,3,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.57651669496772e-14,1.57651669496772e-14,0.0,0.0,Same
+3,NoEquivalenceBand,3,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+3,NoEquivalenceBand,3,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+3,NoEquivalenceBand,3,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.01,0.01,0.0231520672320717,0.0231520672320717,0.0,0.0,Same
+3,NoEquivalenceBand,3,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+3,NoEquivalenceBand,3,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,3,WS,66,Independent chaos,Independent chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+3,NoEquivalenceBand,3,WS,66,Independent chaos,Cluster-Laplacian chaos,0.49,0.49,0.858364425161268,0.858364425161268,0.0,0.0,Same
+3,NoEquivalenceBand,3,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+3,NoEquivalenceBand,3,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+3,NoEquivalenceBand,3,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+3,NoEquivalenceBand,3,WS,66,Independent chaos,Signed-dual-lobe chaos,0.05,0.05,0.115424463084916,0.115424463084916,0.0,0.0,Same
+3,NoEquivalenceBand,3,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,3,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+3,NoEquivalenceBand,3,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,9.88098491916389e-15,9.88098491916389e-15,0.0,0.0,Same
+3,NoEquivalenceBand,3,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+3,NoEquivalenceBand,3,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+3,NoEquivalenceBand,3,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+3,NoEquivalenceBand,3,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.05,0.05,0.115424463084916,0.115424463084916,0.0,0.0,Same
+3,NoEquivalenceBand,3,BA,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,3,BA,66,Independent chaos,Independent chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+3,NoEquivalenceBand,3,BA,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+3,NoEquivalenceBand,3,BA,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+3,NoEquivalenceBand,3,BA,66,Independent chaos,Centrality-localized chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+3,NoEquivalenceBand,3,BA,66,Independent chaos,Temporal-burst chaos,0.0,0.0,2.22044604925031e-16,2.22044604925031e-16,0.0,0.0,Same
+3,NoEquivalenceBand,3,BA,66,Independent chaos,Signed-dual-lobe chaos,0.01,0.01,0.0232243432246462,0.0232243432246462,0.0,0.0,Same
+3,NoEquivalenceBand,3,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,3,BA,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+3,NoEquivalenceBand,3,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+3,NoEquivalenceBand,3,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+3,NoEquivalenceBand,3,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+3,NoEquivalenceBand,3,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,2.22044604925031e-16,2.22044604925031e-16,0.0,0.0,Same
+3,NoEquivalenceBand,3,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+3,NoEquivalenceBand,4,ER,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+3,NoEquivalenceBand,4,ER,66,Independent chaos,Independent chaos,0.01,0.01,0.014447205958417,0.014447205958417,0.0,0.0,Same
+3,NoEquivalenceBand,4,ER,66,Independent chaos,Cluster-Laplacian chaos,0.02,0.02,0.040137987855644,0.040137987855644,0.0,0.0,Same
+3,NoEquivalenceBand,4,ER,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.014688035821498,0.014688035821498,0.0,0.0,Same
+3,NoEquivalenceBand,4,ER,66,Independent chaos,Centrality-localized chaos,0.01,0.01,0.0169177322373306,0.0169177322373306,0.0,0.0,Same
+3,NoEquivalenceBand,4,ER,66,Independent chaos,Temporal-burst chaos,0.01,0.01,0.0143270485505643,0.0143270485505643,0.0,0.0,Same
+3,NoEquivalenceBand,4,ER,66,Independent chaos,Signed-dual-lobe chaos,0.03,0.03,0.0648413478746926,0.0648413478746926,0.0,0.0,Same
+3,NoEquivalenceBand,4,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+3,NoEquivalenceBand,4,ER,66,Cluster-Laplacian chaos,Independent chaos,0.02,0.02,0.030999302406744,0.030999302406744,0.0,0.0,Same
+3,NoEquivalenceBand,4,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.01,0.01,0.0241353681333576,0.0241353681333576,0.0,0.0,Same
+3,NoEquivalenceBand,4,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.01,0.01,0.0201843777531486,0.0201843777531486,0.0,0.0,Same
+3,NoEquivalenceBand,4,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.01,0.01,0.0181415102590474,0.0181415102590474,0.0,0.0,Same
+3,NoEquivalenceBand,4,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.01,0.01,0.0181076905791152,0.0181076905791152,0.0,0.0,Same
+3,NoEquivalenceBand,4,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.03,0.03,0.063783263752077,0.063783263752077,0.0,0.0,Same
+3,NoEquivalenceBand,4,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,4,WS,66,Independent chaos,Independent chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+3,NoEquivalenceBand,4,WS,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,5.10702591327572e-15,5.10702591327572e-15,0.0,0.0,Same
+3,NoEquivalenceBand,4,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+3,NoEquivalenceBand,4,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+3,NoEquivalenceBand,4,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+3,NoEquivalenceBand,4,WS,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+3,NoEquivalenceBand,4,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,4,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+3,NoEquivalenceBand,4,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,5.10702591327572e-15,5.10702591327572e-15,0.0,0.0,Same
+3,NoEquivalenceBand,4,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+3,NoEquivalenceBand,4,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+3,NoEquivalenceBand,4,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+3,NoEquivalenceBand,4,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+3,NoEquivalenceBand,4,BA,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+3,NoEquivalenceBand,4,BA,66,Independent chaos,Independent chaos,0.01,0.01,0.0139923090706475,0.0139923090706475,0.0,0.0,Same
+3,NoEquivalenceBand,4,BA,66,Independent chaos,Cluster-Laplacian chaos,0.02,0.02,0.0424603306518305,0.0424603306518305,0.0,0.0,Same
+3,NoEquivalenceBand,4,BA,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.0156514533108202,0.0156514533108202,0.0,0.0,Same
+3,NoEquivalenceBand,4,BA,66,Independent chaos,Centrality-localized chaos,0.01,0.01,0.0156401838370173,0.0156401838370173,0.0,0.0,Same
+3,NoEquivalenceBand,4,BA,66,Independent chaos,Temporal-burst chaos,0.01,0.01,0.0152873861451992,0.0152873861451992,0.0,0.0,Same
+3,NoEquivalenceBand,4,BA,66,Independent chaos,Signed-dual-lobe chaos,0.02,0.02,0.0427900440402048,0.0427900440402048,0.0,0.0,Same
+3,NoEquivalenceBand,4,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,4,BA,66,Cluster-Laplacian chaos,Independent chaos,0.04,0.04,0.0808407843831046,0.0808407843831046,0.0,0.0,Same
+3,NoEquivalenceBand,4,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.35447209004269e-14,1.35447209004269e-14,0.0,0.0,Same
+3,NoEquivalenceBand,4,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+3,NoEquivalenceBand,4,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.01,0.01,0.0241830737217117,0.0241830737217117,0.0,0.0,Same
+3,NoEquivalenceBand,4,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.0443485011194631,0.0443485011194631,0.0,0.0,Same
+3,NoEquivalenceBand,4,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+3,NoEquivalenceBand,5,ER,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,5,ER,66,Independent chaos,Independent chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+3,NoEquivalenceBand,5,ER,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.48769885299771e-14,1.48769885299771e-14,0.0,0.0,Same
+3,NoEquivalenceBand,5,ER,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+3,NoEquivalenceBand,5,ER,66,Independent chaos,Centrality-localized chaos,0.0,0.0,1.88737914186277e-15,1.88737914186277e-15,0.0,0.0,Same
+3,NoEquivalenceBand,5,ER,66,Independent chaos,Temporal-burst chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+3,NoEquivalenceBand,5,ER,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+3,NoEquivalenceBand,5,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,5,ER,66,Cluster-Laplacian chaos,Independent chaos,0.08,0.08,0.174326374027387,0.174326374027387,0.0,0.0,Same
+3,NoEquivalenceBand,5,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.48769885299771e-14,1.48769885299771e-14,0.0,0.0,Same
+3,NoEquivalenceBand,5,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.01,0.01,0.0222530126167928,0.0222530126167928,0.0,0.0,Same
+3,NoEquivalenceBand,5,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.01,0.01,0.0217245581172991,0.0217245581172991,0.0,0.0,Same
+3,NoEquivalenceBand,5,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.0406898435397277,0.0406898435397277,0.0,0.0,Same
+3,NoEquivalenceBand,5,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+3,NoEquivalenceBand,5,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,5,WS,66,Independent chaos,Independent chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,5,WS,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+3,NoEquivalenceBand,5,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+3,NoEquivalenceBand,5,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+3,NoEquivalenceBand,5,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+3,NoEquivalenceBand,5,WS,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,5,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,5,WS,66,Cluster-Laplacian chaos,Independent chaos,0.03,0.03,0.057684061159286,0.057684061159286,0.0,0.0,Same
+3,NoEquivalenceBand,5,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+3,NoEquivalenceBand,5,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+3,NoEquivalenceBand,5,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.03,0.03,0.0579767092436511,0.0579767092436511,0.0,0.0,Same
+3,NoEquivalenceBand,5,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+3,NoEquivalenceBand,5,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,5,BA,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,5,BA,66,Independent chaos,Independent chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+3,NoEquivalenceBand,5,BA,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.65423230669148e-14,1.65423230669148e-14,0.0,0.0,Same
+3,NoEquivalenceBand,5,BA,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+3,NoEquivalenceBand,5,BA,66,Independent chaos,Centrality-localized chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+3,NoEquivalenceBand,5,BA,66,Independent chaos,Temporal-burst chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+3,NoEquivalenceBand,5,BA,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+3,NoEquivalenceBand,5,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,5,BA,66,Cluster-Laplacian chaos,Independent chaos,0.03,0.03,0.0522972950462841,0.0522972950462841,0.0,0.0,Same
+3,NoEquivalenceBand,5,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.65423230669148e-14,1.65423230669148e-14,0.0,0.0,Same
+3,NoEquivalenceBand,5,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+3,NoEquivalenceBand,5,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+3,NoEquivalenceBand,5,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.03,0.03,0.0552411396717982,0.0552411396717982,0.0,0.0,Same
+3,NoEquivalenceBand,5,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+3,NoEquivalenceBand,6,ER,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+3,NoEquivalenceBand,6,ER,66,Independent chaos,Independent chaos,0.01,0.01,0.0225948088723646,0.0225948088723646,0.0,0.0,Same
+3,NoEquivalenceBand,6,ER,66,Independent chaos,Cluster-Laplacian chaos,0.01,0.01,0.0185513556630297,0.0185513556630297,0.0,0.0,Same
+3,NoEquivalenceBand,6,ER,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.0207889733077851,0.0207889733077851,0.0,0.0,Same
+3,NoEquivalenceBand,6,ER,66,Independent chaos,Centrality-localized chaos,0.01,0.01,0.0215106388750299,0.0215106388750299,0.0,0.0,Same
+3,NoEquivalenceBand,6,ER,66,Independent chaos,Temporal-burst chaos,0.01,0.01,0.0219018387141842,0.0219018387141842,0.0,0.0,Same
+3,NoEquivalenceBand,6,ER,66,Independent chaos,Signed-dual-lobe chaos,0.06,0.06,0.156857715574266,0.156857715574266,0.0,0.0,Same
+3,NoEquivalenceBand,6,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,6,ER,66,Cluster-Laplacian chaos,Independent chaos,0.01,0.01,0.0225948088723646,0.0225948088723646,0.0,0.0,Same
+3,NoEquivalenceBand,6,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.57651669496772e-14,1.57651669496772e-14,0.0,0.0,Same
+3,NoEquivalenceBand,6,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,2.22044604925031e-16,2.22044604925031e-16,0.0,0.0,Same
+3,NoEquivalenceBand,6,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-1.33226762955019e-15,-1.33226762955019e-15,0.0,0.0,Same
+3,NoEquivalenceBand,6,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+3,NoEquivalenceBand,6,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.06,0.06,0.164230496741404,0.164230496741404,0.0,0.0,Same
+3,NoEquivalenceBand,6,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,6,WS,66,Independent chaos,Independent chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+3,NoEquivalenceBand,6,WS,66,Independent chaos,Cluster-Laplacian chaos,0.53,0.53,0.855602510241959,0.855602510241959,0.0,0.0,Same
+3,NoEquivalenceBand,6,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+3,NoEquivalenceBand,6,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+3,NoEquivalenceBand,6,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,6,WS,66,Independent chaos,Signed-dual-lobe chaos,0.39,0.39,0.680574924286412,0.680574924286412,0.0,0.0,Same
+3,NoEquivalenceBand,6,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,6,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+3,NoEquivalenceBand,6,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,-2.88657986402541e-15,-2.88657986402541e-15,0.0,0.0,Same
+3,NoEquivalenceBand,6,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+3,NoEquivalenceBand,6,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+3,NoEquivalenceBand,6,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,6,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,-1.11022302462516e-15,-1.11022302462516e-15,0.0,0.0,Same
+3,NoEquivalenceBand,6,BA,66,Independent chaos,Neutral unit OD,0.04,0.04,0.0979797979797979,0.0979797979797979,0.0,0.0,Same
+3,NoEquivalenceBand,6,BA,66,Independent chaos,Independent chaos,0.03,0.03,0.0827932253679237,0.0827932253679237,0.0,0.0,Same
+3,NoEquivalenceBand,6,BA,66,Independent chaos,Cluster-Laplacian chaos,0.03,0.03,0.0812781079084732,0.0812781079084732,0.0,0.0,Same
+3,NoEquivalenceBand,6,BA,66,Independent chaos,Mixed independent-cluster chaos,0.03,0.03,0.0824770420457984,0.0824770420457984,0.0,0.0,Same
+3,NoEquivalenceBand,6,BA,66,Independent chaos,Centrality-localized chaos,0.03,0.03,0.0818900246219,0.0818900246219,0.0,0.0,Same
+3,NoEquivalenceBand,6,BA,66,Independent chaos,Temporal-burst chaos,0.03,0.03,0.0815005470330983,0.0815005470330983,0.0,0.0,Same
+3,NoEquivalenceBand,6,BA,66,Independent chaos,Signed-dual-lobe chaos,0.05,0.05,0.116948798773325,0.116948798773325,0.0,0.0,Same
+3,NoEquivalenceBand,6,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+3,NoEquivalenceBand,6,BA,66,Cluster-Laplacian chaos,Independent chaos,0.08,0.08,0.167497569755718,0.167497569755718,0.0,0.0,Same
+3,NoEquivalenceBand,6,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.46549439250521e-14,1.46549439250521e-14,0.0,0.0,Same
+3,NoEquivalenceBand,6,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+3,NoEquivalenceBand,6,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.03,0.03,0.0818900246219,0.0818900246219,0.0,0.0,Same
+3,NoEquivalenceBand,6,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.043603584383322,0.043603584383322,0.0,0.0,Same
+3,NoEquivalenceBand,6,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.01,0.01,0.0210757106645799,0.0210757106645799,0.0,0.0,Same
+4,CapacityOnly,2,ER,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+4,CapacityOnly,2,ER,66,Independent chaos,Independent chaos,0.05,0.04,0.124099215103836,0.1085746421406,0.010000000000000002,0.015524572963235991,Worse
+4,CapacityOnly,2,ER,66,Independent chaos,Cluster-Laplacian chaos,0.03,0.02,0.0660739256077966,0.0424603306518302,0.009999999999999998,0.023613594955966398,Worse
+4,CapacityOnly,2,ER,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.020788973307786,0.020788973307786,0.0,0.0,Same
+4,CapacityOnly,2,ER,66,Independent chaos,Centrality-localized chaos,0.02,0.02,0.0446938736150604,0.0446938736150604,0.0,0.0,Same
+4,CapacityOnly,2,ER,66,Independent chaos,Temporal-burst chaos,0.02,0.02,0.0436594630887505,0.0436594630887505,0.0,0.0,Same
+4,CapacityOnly,2,ER,66,Independent chaos,Signed-dual-lobe chaos,0.1,0.1,0.251759876051952,0.250998999309208,0.0,0.0007608767427439989,Worse
+4,CapacityOnly,2,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.21,0.2,0.468282828282828,0.453535353535354,0.009999999999999981,0.01474747474747401,Worse
+4,CapacityOnly,2,ER,66,Cluster-Laplacian chaos,Independent chaos,0.22,0.24,0.448284326277547,0.452756271503747,-0.01999999999999999,-0.00447194522619998,Better
+4,CapacityOnly,2,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.27,0.26,0.585467731302295,0.570123276447631,0.010000000000000009,0.015344454854663958,Worse
+4,CapacityOnly,2,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.35,0.35,0.675636135909351,0.67395317089399,0.0,0.0016829650153610265,Worse
+4,CapacityOnly,2,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.12,0.17,0.217688627279335,0.313377764201973,-0.05000000000000002,-0.095689136922638,Better
+4,CapacityOnly,2,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.13,0.13,0.24007952031149,0.24007952031149,0.0,0.0,Same
+4,CapacityOnly,2,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.19,0.19,0.440003393859538,0.436464972344274,0.0,0.003538421515264012,Worse
+4,CapacityOnly,2,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,2,WS,66,Independent chaos,Independent chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+4,CapacityOnly,2,WS,66,Independent chaos,Cluster-Laplacian chaos,0.15,0.14,0.323713441809453,0.300431722719385,0.009999999999999981,0.023281719090067987,Worse
+4,CapacityOnly,2,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+4,CapacityOnly,2,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+4,CapacityOnly,2,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+4,CapacityOnly,2,WS,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,2,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,2,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+4,CapacityOnly,2,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.06581410364015e-14,1.06581410364015e-14,0.0,0.0,Same
+4,CapacityOnly,2,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+4,CapacityOnly,2,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+4,CapacityOnly,2,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+4,CapacityOnly,2,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,2,BA,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,2,BA,66,Independent chaos,Independent chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+4,CapacityOnly,2,BA,66,Independent chaos,Cluster-Laplacian chaos,0.01,0.01,0.0241353681333578,0.0241353681333578,0.0,0.0,Same
+4,CapacityOnly,2,BA,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+4,CapacityOnly,2,BA,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+4,CapacityOnly,2,BA,66,Independent chaos,Temporal-burst chaos,0.0,0.0,1.33226762955019e-15,1.33226762955019e-15,0.0,0.0,Same
+4,CapacityOnly,2,BA,66,Independent chaos,Signed-dual-lobe chaos,0.01,0.01,0.0262593756503213,0.0262593756503213,0.0,0.0,Same
+4,CapacityOnly,2,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,2,BA,66,Cluster-Laplacian chaos,Independent chaos,0.07,0.07,0.11763733639531,0.11763733639531,0.0,0.0,Same
+4,CapacityOnly,2,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.57651669496772e-14,1.57651669496772e-14,0.0,0.0,Same
+4,CapacityOnly,2,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+4,CapacityOnly,2,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.02,0.02,0.0385572713456694,0.0385572713456694,0.0,0.0,Same
+4,CapacityOnly,2,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.0381188950312817,0.0381188950312817,0.0,0.0,Same
+4,CapacityOnly,2,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+4,CapacityOnly,3,ER,66,Independent chaos,Neutral unit OD,0.02,0.02,0.0397979797979798,0.0397979797979798,0.0,0.0,Same
+4,CapacityOnly,3,ER,66,Independent chaos,Independent chaos,0.04,0.03,0.0738169708391516,0.0529690166525489,0.010000000000000002,0.020847954186602707,Worse
+4,CapacityOnly,3,ER,66,Independent chaos,Cluster-Laplacian chaos,0.02,0.02,0.0346000934955033,0.0346000934955033,0.0,0.0,Same
+4,CapacityOnly,3,ER,66,Independent chaos,Mixed independent-cluster chaos,0.02,0.02,0.0350301436453959,0.0350301436453959,0.0,0.0,Same
+4,CapacityOnly,3,ER,66,Independent chaos,Centrality-localized chaos,0.04,0.03,0.0745014655010071,0.0540254703612936,0.010000000000000002,0.0204759951397135,Worse
+4,CapacityOnly,3,ER,66,Independent chaos,Temporal-burst chaos,0.02,0.02,0.0378014136666026,0.0378014136666026,0.0,0.0,Same
+4,CapacityOnly,3,ER,66,Independent chaos,Signed-dual-lobe chaos,0.02,0.02,0.0360688755539965,0.0360688755539965,0.0,0.0,Same
+4,CapacityOnly,3,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,3,ER,66,Cluster-Laplacian chaos,Independent chaos,0.04,0.03,0.0738169708391516,0.0529690166525489,0.010000000000000002,0.020847954186602707,Worse
+4,CapacityOnly,3,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.57651669496772e-14,1.57651669496772e-14,0.0,0.0,Same
+4,CapacityOnly,3,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+4,CapacityOnly,3,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+4,CapacityOnly,3,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.01,0.01,0.0231520672320717,0.0231520672320717,0.0,0.0,Same
+4,CapacityOnly,3,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+4,CapacityOnly,3,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,3,WS,66,Independent chaos,Independent chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+4,CapacityOnly,3,WS,66,Independent chaos,Cluster-Laplacian chaos,0.56,0.49,0.917683870215277,0.858364425161268,0.07000000000000006,0.05931944505400899,Worse
+4,CapacityOnly,3,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+4,CapacityOnly,3,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+4,CapacityOnly,3,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+4,CapacityOnly,3,WS,66,Independent chaos,Signed-dual-lobe chaos,0.05,0.05,0.115424463084916,0.115424463084916,0.0,0.0,Same
+4,CapacityOnly,3,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,3,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+4,CapacityOnly,3,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,9.88098491916389e-15,9.88098491916389e-15,0.0,0.0,Same
+4,CapacityOnly,3,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+4,CapacityOnly,3,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+4,CapacityOnly,3,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+4,CapacityOnly,3,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.05,0.05,0.115424463084916,0.115424463084916,0.0,0.0,Same
+4,CapacityOnly,3,BA,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,3,BA,66,Independent chaos,Independent chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+4,CapacityOnly,3,BA,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+4,CapacityOnly,3,BA,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+4,CapacityOnly,3,BA,66,Independent chaos,Centrality-localized chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+4,CapacityOnly,3,BA,66,Independent chaos,Temporal-burst chaos,0.0,0.0,2.22044604925031e-16,2.22044604925031e-16,0.0,0.0,Same
+4,CapacityOnly,3,BA,66,Independent chaos,Signed-dual-lobe chaos,0.01,0.01,0.0232243432246462,0.0232243432246462,0.0,0.0,Same
+4,CapacityOnly,3,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,3,BA,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+4,CapacityOnly,3,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+4,CapacityOnly,3,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+4,CapacityOnly,3,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+4,CapacityOnly,3,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,2.22044604925031e-16,2.22044604925031e-16,0.0,0.0,Same
+4,CapacityOnly,3,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+4,CapacityOnly,4,ER,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+4,CapacityOnly,4,ER,66,Independent chaos,Independent chaos,0.01,0.01,0.014447205958417,0.014447205958417,0.0,0.0,Same
+4,CapacityOnly,4,ER,66,Independent chaos,Cluster-Laplacian chaos,0.02,0.02,0.040137987855644,0.040137987855644,0.0,0.0,Same
+4,CapacityOnly,4,ER,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.014688035821498,0.014688035821498,0.0,0.0,Same
+4,CapacityOnly,4,ER,66,Independent chaos,Centrality-localized chaos,0.01,0.01,0.0169177322373306,0.0169177322373306,0.0,0.0,Same
+4,CapacityOnly,4,ER,66,Independent chaos,Temporal-burst chaos,0.01,0.01,0.0143270485505643,0.0143270485505643,0.0,0.0,Same
+4,CapacityOnly,4,ER,66,Independent chaos,Signed-dual-lobe chaos,0.03,0.03,0.0648413478746926,0.0648413478746926,0.0,0.0,Same
+4,CapacityOnly,4,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+4,CapacityOnly,4,ER,66,Cluster-Laplacian chaos,Independent chaos,0.02,0.02,0.030999302406744,0.030999302406744,0.0,0.0,Same
+4,CapacityOnly,4,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.01,0.01,0.0241353681333576,0.0241353681333576,0.0,0.0,Same
+4,CapacityOnly,4,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.01,0.01,0.0201843777531486,0.0201843777531486,0.0,0.0,Same
+4,CapacityOnly,4,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.01,0.01,0.0181415102590474,0.0181415102590474,0.0,0.0,Same
+4,CapacityOnly,4,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.01,0.01,0.0181076905791152,0.0181076905791152,0.0,0.0,Same
+4,CapacityOnly,4,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.03,0.03,0.063783263752077,0.063783263752077,0.0,0.0,Same
+4,CapacityOnly,4,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,4,WS,66,Independent chaos,Independent chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+4,CapacityOnly,4,WS,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,5.10702591327572e-15,5.10702591327572e-15,0.0,0.0,Same
+4,CapacityOnly,4,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+4,CapacityOnly,4,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+4,CapacityOnly,4,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+4,CapacityOnly,4,WS,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+4,CapacityOnly,4,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,4,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+4,CapacityOnly,4,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,5.10702591327572e-15,5.10702591327572e-15,0.0,0.0,Same
+4,CapacityOnly,4,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+4,CapacityOnly,4,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+4,CapacityOnly,4,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+4,CapacityOnly,4,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+4,CapacityOnly,4,BA,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+4,CapacityOnly,4,BA,66,Independent chaos,Independent chaos,0.01,0.01,0.0139923090706475,0.0139923090706475,0.0,0.0,Same
+4,CapacityOnly,4,BA,66,Independent chaos,Cluster-Laplacian chaos,0.02,0.02,0.0424603306518305,0.0424603306518305,0.0,0.0,Same
+4,CapacityOnly,4,BA,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.0156514533108202,0.0156514533108202,0.0,0.0,Same
+4,CapacityOnly,4,BA,66,Independent chaos,Centrality-localized chaos,0.01,0.01,0.0156401838370173,0.0156401838370173,0.0,0.0,Same
+4,CapacityOnly,4,BA,66,Independent chaos,Temporal-burst chaos,0.01,0.01,0.0152873861451992,0.0152873861451992,0.0,0.0,Same
+4,CapacityOnly,4,BA,66,Independent chaos,Signed-dual-lobe chaos,0.02,0.02,0.0427900440402048,0.0427900440402048,0.0,0.0,Same
+4,CapacityOnly,4,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,4,BA,66,Cluster-Laplacian chaos,Independent chaos,0.04,0.04,0.0808407843831046,0.0808407843831046,0.0,0.0,Same
+4,CapacityOnly,4,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.35447209004269e-14,1.35447209004269e-14,0.0,0.0,Same
+4,CapacityOnly,4,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+4,CapacityOnly,4,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.01,0.01,0.0241830737217117,0.0241830737217117,0.0,0.0,Same
+4,CapacityOnly,4,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.0443485011194631,0.0443485011194631,0.0,0.0,Same
+4,CapacityOnly,4,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+4,CapacityOnly,5,ER,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,5,ER,66,Independent chaos,Independent chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+4,CapacityOnly,5,ER,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.48769885299771e-14,1.48769885299771e-14,0.0,0.0,Same
+4,CapacityOnly,5,ER,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+4,CapacityOnly,5,ER,66,Independent chaos,Centrality-localized chaos,0.0,0.0,1.88737914186277e-15,1.88737914186277e-15,0.0,0.0,Same
+4,CapacityOnly,5,ER,66,Independent chaos,Temporal-burst chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+4,CapacityOnly,5,ER,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+4,CapacityOnly,5,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,5,ER,66,Cluster-Laplacian chaos,Independent chaos,0.08,0.08,0.174326374027387,0.174326374027387,0.0,0.0,Same
+4,CapacityOnly,5,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.48769885299771e-14,1.48769885299771e-14,0.0,0.0,Same
+4,CapacityOnly,5,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.01,0.01,0.0222530126167928,0.0222530126167928,0.0,0.0,Same
+4,CapacityOnly,5,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.01,0.01,0.0217245581172991,0.0217245581172991,0.0,0.0,Same
+4,CapacityOnly,5,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.0406898435397277,0.0406898435397277,0.0,0.0,Same
+4,CapacityOnly,5,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+4,CapacityOnly,5,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,5,WS,66,Independent chaos,Independent chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,5,WS,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+4,CapacityOnly,5,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+4,CapacityOnly,5,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+4,CapacityOnly,5,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+4,CapacityOnly,5,WS,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,5,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,5,WS,66,Cluster-Laplacian chaos,Independent chaos,0.03,0.03,0.0576840611592863,0.057684061159286,0.0,2.983724378680108e-16,Same
+4,CapacityOnly,5,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+4,CapacityOnly,5,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+4,CapacityOnly,5,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.03,0.03,0.0579767092436513,0.0579767092436511,0.0,2.0122792321330962e-16,Same
+4,CapacityOnly,5,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+4,CapacityOnly,5,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,5,BA,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,5,BA,66,Independent chaos,Independent chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+4,CapacityOnly,5,BA,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.65423230669148e-14,1.65423230669148e-14,0.0,0.0,Same
+4,CapacityOnly,5,BA,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+4,CapacityOnly,5,BA,66,Independent chaos,Centrality-localized chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+4,CapacityOnly,5,BA,66,Independent chaos,Temporal-burst chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+4,CapacityOnly,5,BA,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+4,CapacityOnly,5,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,5,BA,66,Cluster-Laplacian chaos,Independent chaos,0.03,0.03,0.0522972950462841,0.0522972950462841,0.0,0.0,Same
+4,CapacityOnly,5,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.65423230669148e-14,1.65423230669148e-14,0.0,0.0,Same
+4,CapacityOnly,5,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+4,CapacityOnly,5,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+4,CapacityOnly,5,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.03,0.03,0.0552411396717982,0.0552411396717982,0.0,0.0,Same
+4,CapacityOnly,5,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+4,CapacityOnly,6,ER,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+4,CapacityOnly,6,ER,66,Independent chaos,Independent chaos,0.01,0.01,0.0225948088723646,0.0225948088723646,0.0,0.0,Same
+4,CapacityOnly,6,ER,66,Independent chaos,Cluster-Laplacian chaos,0.01,0.01,0.0185513556630297,0.0185513556630297,0.0,0.0,Same
+4,CapacityOnly,6,ER,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.0207889733077851,0.0207889733077851,0.0,0.0,Same
+4,CapacityOnly,6,ER,66,Independent chaos,Centrality-localized chaos,0.01,0.01,0.0215106388750299,0.0215106388750299,0.0,0.0,Same
+4,CapacityOnly,6,ER,66,Independent chaos,Temporal-burst chaos,0.01,0.01,0.0219018387141842,0.0219018387141842,0.0,0.0,Same
+4,CapacityOnly,6,ER,66,Independent chaos,Signed-dual-lobe chaos,0.07,0.06,0.180567271968871,0.156857715574266,0.010000000000000009,0.023709556394605008,Worse
+4,CapacityOnly,6,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,6,ER,66,Cluster-Laplacian chaos,Independent chaos,0.01,0.01,0.0225948088723646,0.0225948088723646,0.0,0.0,Same
+4,CapacityOnly,6,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.57651669496772e-14,1.57651669496772e-14,0.0,0.0,Same
+4,CapacityOnly,6,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,2.22044604925031e-16,2.22044604925031e-16,0.0,0.0,Same
+4,CapacityOnly,6,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-1.33226762955019e-15,-1.33226762955019e-15,0.0,0.0,Same
+4,CapacityOnly,6,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+4,CapacityOnly,6,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.06,0.06,0.164230496741403,0.164230496741404,0.0,-9.992007221626409e-16,Same
+4,CapacityOnly,6,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,6,WS,66,Independent chaos,Independent chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+4,CapacityOnly,6,WS,66,Independent chaos,Cluster-Laplacian chaos,0.53,0.53,0.856449683599795,0.855602510241959,0.0,0.0008471733578360174,Worse
+4,CapacityOnly,6,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+4,CapacityOnly,6,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+4,CapacityOnly,6,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,6,WS,66,Independent chaos,Signed-dual-lobe chaos,0.4,0.39,0.699374703568773,0.680574924286412,0.010000000000000009,0.018799779282360984,Worse
+4,CapacityOnly,6,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,6,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+4,CapacityOnly,6,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,-2.88657986402541e-15,-2.88657986402541e-15,0.0,0.0,Same
+4,CapacityOnly,6,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+4,CapacityOnly,6,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+4,CapacityOnly,6,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,6,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,-1.11022302462516e-15,-1.11022302462516e-15,0.0,0.0,Same
+4,CapacityOnly,6,BA,66,Independent chaos,Neutral unit OD,0.04,0.04,0.0979797979797979,0.0979797979797979,0.0,0.0,Same
+4,CapacityOnly,6,BA,66,Independent chaos,Independent chaos,0.03,0.03,0.0827932253679237,0.0827932253679237,0.0,0.0,Same
+4,CapacityOnly,6,BA,66,Independent chaos,Cluster-Laplacian chaos,0.03,0.03,0.0812781079084732,0.0812781079084732,0.0,0.0,Same
+4,CapacityOnly,6,BA,66,Independent chaos,Mixed independent-cluster chaos,0.03,0.03,0.0824770420457984,0.0824770420457984,0.0,0.0,Same
+4,CapacityOnly,6,BA,66,Independent chaos,Centrality-localized chaos,0.03,0.03,0.0818900246219,0.0818900246219,0.0,0.0,Same
+4,CapacityOnly,6,BA,66,Independent chaos,Temporal-burst chaos,0.03,0.03,0.0815005470330983,0.0815005470330983,0.0,0.0,Same
+4,CapacityOnly,6,BA,66,Independent chaos,Signed-dual-lobe chaos,0.05,0.05,0.116948798773325,0.116948798773325,0.0,0.0,Same
+4,CapacityOnly,6,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+4,CapacityOnly,6,BA,66,Cluster-Laplacian chaos,Independent chaos,0.08,0.08,0.167497569755718,0.167497569755718,0.0,0.0,Same
+4,CapacityOnly,6,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.46549439250521e-14,1.46549439250521e-14,0.0,0.0,Same
+4,CapacityOnly,6,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+4,CapacityOnly,6,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.03,0.03,0.0818900246219,0.0818900246219,0.0,0.0,Same
+4,CapacityOnly,6,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.043603584383322,0.043603584383322,0.0,0.0,Same
+4,CapacityOnly,6,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.01,0.01,0.0210757106645799,0.0210757106645799,0.0,0.0,Same
+5,HybridOnly,2,ER,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+5,HybridOnly,2,ER,66,Independent chaos,Independent chaos,0.04,0.04,0.1085746421406,0.1085746421406,0.0,0.0,Same
+5,HybridOnly,2,ER,66,Independent chaos,Cluster-Laplacian chaos,0.02,0.02,0.0424603306518302,0.0424603306518302,0.0,0.0,Same
+5,HybridOnly,2,ER,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.020788973307786,0.020788973307786,0.0,0.0,Same
+5,HybridOnly,2,ER,66,Independent chaos,Centrality-localized chaos,0.02,0.02,0.0446938736150604,0.0446938736150604,0.0,0.0,Same
+5,HybridOnly,2,ER,66,Independent chaos,Temporal-burst chaos,0.02,0.02,0.0436594630887505,0.0436594630887505,0.0,0.0,Same
+5,HybridOnly,2,ER,66,Independent chaos,Signed-dual-lobe chaos,0.1,0.1,0.250998999309208,0.250998999309208,0.0,0.0,Same
+5,HybridOnly,2,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.2,0.2,0.453535353535354,0.453535353535354,0.0,0.0,Same
+5,HybridOnly,2,ER,66,Cluster-Laplacian chaos,Independent chaos,0.24,0.24,0.452756271503747,0.452756271503747,0.0,0.0,Same
+5,HybridOnly,2,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.26,0.26,0.570123276447631,0.570123276447631,0.0,0.0,Same
+5,HybridOnly,2,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.35,0.35,0.67395317089399,0.67395317089399,0.0,0.0,Same
+5,HybridOnly,2,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.17,0.17,0.313108385165731,0.313377764201973,0.0,-0.0002693790362420234,Better
+5,HybridOnly,2,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.16,0.13,0.311343970920779,0.24007952031149,0.03,0.07126445060928899,Worse
+5,HybridOnly,2,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.19,0.19,0.436464972344273,0.436464972344274,0.0,-9.992007221626409e-16,Same
+5,HybridOnly,2,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,2,WS,66,Independent chaos,Independent chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+5,HybridOnly,2,WS,66,Independent chaos,Cluster-Laplacian chaos,0.14,0.14,0.300431722719385,0.300431722719385,0.0,0.0,Same
+5,HybridOnly,2,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+5,HybridOnly,2,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+5,HybridOnly,2,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+5,HybridOnly,2,WS,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,2,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,2,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+5,HybridOnly,2,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.06581410364015e-14,1.06581410364015e-14,0.0,0.0,Same
+5,HybridOnly,2,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+5,HybridOnly,2,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+5,HybridOnly,2,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+5,HybridOnly,2,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,2,BA,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,2,BA,66,Independent chaos,Independent chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+5,HybridOnly,2,BA,66,Independent chaos,Cluster-Laplacian chaos,0.01,0.01,0.0241353681333578,0.0241353681333578,0.0,0.0,Same
+5,HybridOnly,2,BA,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+5,HybridOnly,2,BA,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+5,HybridOnly,2,BA,66,Independent chaos,Temporal-burst chaos,0.0,0.0,1.33226762955019e-15,1.33226762955019e-15,0.0,0.0,Same
+5,HybridOnly,2,BA,66,Independent chaos,Signed-dual-lobe chaos,0.01,0.01,0.0262593756503213,0.0262593756503213,0.0,0.0,Same
+5,HybridOnly,2,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,2,BA,66,Cluster-Laplacian chaos,Independent chaos,0.07,0.07,0.11763733639531,0.11763733639531,0.0,0.0,Same
+5,HybridOnly,2,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.57651669496772e-14,1.57651669496772e-14,0.0,0.0,Same
+5,HybridOnly,2,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+5,HybridOnly,2,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.02,0.02,0.0385572713456694,0.0385572713456694,0.0,0.0,Same
+5,HybridOnly,2,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.0381188950312817,0.0381188950312817,0.0,0.0,Same
+5,HybridOnly,2,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+5,HybridOnly,3,ER,66,Independent chaos,Neutral unit OD,0.02,0.02,0.0397979797979798,0.0397979797979798,0.0,0.0,Same
+5,HybridOnly,3,ER,66,Independent chaos,Independent chaos,0.03,0.03,0.0529690166525489,0.0529690166525489,0.0,0.0,Same
+5,HybridOnly,3,ER,66,Independent chaos,Cluster-Laplacian chaos,0.02,0.02,0.0346000934955033,0.0346000934955033,0.0,0.0,Same
+5,HybridOnly,3,ER,66,Independent chaos,Mixed independent-cluster chaos,0.02,0.02,0.0350301436453959,0.0350301436453959,0.0,0.0,Same
+5,HybridOnly,3,ER,66,Independent chaos,Centrality-localized chaos,0.03,0.03,0.0540254703612936,0.0540254703612936,0.0,0.0,Same
+5,HybridOnly,3,ER,66,Independent chaos,Temporal-burst chaos,0.02,0.02,0.0378014136666026,0.0378014136666026,0.0,0.0,Same
+5,HybridOnly,3,ER,66,Independent chaos,Signed-dual-lobe chaos,0.02,0.02,0.0360688755539965,0.0360688755539965,0.0,0.0,Same
+5,HybridOnly,3,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,3,ER,66,Cluster-Laplacian chaos,Independent chaos,0.03,0.03,0.0529690166525489,0.0529690166525489,0.0,0.0,Same
+5,HybridOnly,3,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.57651669496772e-14,1.57651669496772e-14,0.0,0.0,Same
+5,HybridOnly,3,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+5,HybridOnly,3,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+5,HybridOnly,3,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.01,0.01,0.0231520672320717,0.0231520672320717,0.0,0.0,Same
+5,HybridOnly,3,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+5,HybridOnly,3,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,3,WS,66,Independent chaos,Independent chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+5,HybridOnly,3,WS,66,Independent chaos,Cluster-Laplacian chaos,0.49,0.49,0.858364425161268,0.858364425161268,0.0,0.0,Same
+5,HybridOnly,3,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+5,HybridOnly,3,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+5,HybridOnly,3,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+5,HybridOnly,3,WS,66,Independent chaos,Signed-dual-lobe chaos,0.05,0.05,0.115424463084916,0.115424463084916,0.0,0.0,Same
+5,HybridOnly,3,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,3,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+5,HybridOnly,3,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,9.88098491916389e-15,9.88098491916389e-15,0.0,0.0,Same
+5,HybridOnly,3,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+5,HybridOnly,3,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+5,HybridOnly,3,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+5,HybridOnly,3,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.05,0.05,0.115424463084916,0.115424463084916,0.0,0.0,Same
+5,HybridOnly,3,BA,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,3,BA,66,Independent chaos,Independent chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+5,HybridOnly,3,BA,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+5,HybridOnly,3,BA,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+5,HybridOnly,3,BA,66,Independent chaos,Centrality-localized chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+5,HybridOnly,3,BA,66,Independent chaos,Temporal-burst chaos,0.0,0.0,2.22044604925031e-16,2.22044604925031e-16,0.0,0.0,Same
+5,HybridOnly,3,BA,66,Independent chaos,Signed-dual-lobe chaos,0.01,0.01,0.0232243432246462,0.0232243432246462,0.0,0.0,Same
+5,HybridOnly,3,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,3,BA,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+5,HybridOnly,3,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+5,HybridOnly,3,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+5,HybridOnly,3,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+5,HybridOnly,3,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,2.22044604925031e-16,2.22044604925031e-16,0.0,0.0,Same
+5,HybridOnly,3,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+5,HybridOnly,4,ER,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+5,HybridOnly,4,ER,66,Independent chaos,Independent chaos,0.01,0.01,0.014447205958417,0.014447205958417,0.0,0.0,Same
+5,HybridOnly,4,ER,66,Independent chaos,Cluster-Laplacian chaos,0.02,0.02,0.040137987855644,0.040137987855644,0.0,0.0,Same
+5,HybridOnly,4,ER,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.014688035821498,0.014688035821498,0.0,0.0,Same
+5,HybridOnly,4,ER,66,Independent chaos,Centrality-localized chaos,0.01,0.01,0.0169177322373306,0.0169177322373306,0.0,0.0,Same
+5,HybridOnly,4,ER,66,Independent chaos,Temporal-burst chaos,0.01,0.01,0.0143270485505643,0.0143270485505643,0.0,0.0,Same
+5,HybridOnly,4,ER,66,Independent chaos,Signed-dual-lobe chaos,0.03,0.03,0.0648413478746926,0.0648413478746926,0.0,0.0,Same
+5,HybridOnly,4,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+5,HybridOnly,4,ER,66,Cluster-Laplacian chaos,Independent chaos,0.02,0.02,0.030999302406744,0.030999302406744,0.0,0.0,Same
+5,HybridOnly,4,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.01,0.01,0.0241353681333576,0.0241353681333576,0.0,0.0,Same
+5,HybridOnly,4,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.01,0.01,0.0201843777531486,0.0201843777531486,0.0,0.0,Same
+5,HybridOnly,4,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.01,0.01,0.0181415102590474,0.0181415102590474,0.0,0.0,Same
+5,HybridOnly,4,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.01,0.01,0.0181076905791152,0.0181076905791152,0.0,0.0,Same
+5,HybridOnly,4,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.03,0.03,0.063783263752077,0.063783263752077,0.0,0.0,Same
+5,HybridOnly,4,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,4,WS,66,Independent chaos,Independent chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+5,HybridOnly,4,WS,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,5.10702591327572e-15,5.10702591327572e-15,0.0,0.0,Same
+5,HybridOnly,4,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+5,HybridOnly,4,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+5,HybridOnly,4,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+5,HybridOnly,4,WS,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+5,HybridOnly,4,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,4,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+5,HybridOnly,4,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,5.10702591327572e-15,5.10702591327572e-15,0.0,0.0,Same
+5,HybridOnly,4,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+5,HybridOnly,4,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+5,HybridOnly,4,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+5,HybridOnly,4,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+5,HybridOnly,4,BA,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+5,HybridOnly,4,BA,66,Independent chaos,Independent chaos,0.01,0.01,0.0139923090706475,0.0139923090706475,0.0,0.0,Same
+5,HybridOnly,4,BA,66,Independent chaos,Cluster-Laplacian chaos,0.02,0.02,0.0424603306518305,0.0424603306518305,0.0,0.0,Same
+5,HybridOnly,4,BA,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.0156514533108202,0.0156514533108202,0.0,0.0,Same
+5,HybridOnly,4,BA,66,Independent chaos,Centrality-localized chaos,0.01,0.01,0.0156401838370173,0.0156401838370173,0.0,0.0,Same
+5,HybridOnly,4,BA,66,Independent chaos,Temporal-burst chaos,0.01,0.01,0.0152873861451992,0.0152873861451992,0.0,0.0,Same
+5,HybridOnly,4,BA,66,Independent chaos,Signed-dual-lobe chaos,0.02,0.02,0.0427900440402048,0.0427900440402048,0.0,0.0,Same
+5,HybridOnly,4,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,4,BA,66,Cluster-Laplacian chaos,Independent chaos,0.04,0.04,0.0808407843831046,0.0808407843831046,0.0,0.0,Same
+5,HybridOnly,4,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.35447209004269e-14,1.35447209004269e-14,0.0,0.0,Same
+5,HybridOnly,4,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+5,HybridOnly,4,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.01,0.01,0.0241830737217117,0.0241830737217117,0.0,0.0,Same
+5,HybridOnly,4,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.0443485011194631,0.0443485011194631,0.0,0.0,Same
+5,HybridOnly,4,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+5,HybridOnly,5,ER,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,5,ER,66,Independent chaos,Independent chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+5,HybridOnly,5,ER,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.48769885299771e-14,1.48769885299771e-14,0.0,0.0,Same
+5,HybridOnly,5,ER,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+5,HybridOnly,5,ER,66,Independent chaos,Centrality-localized chaos,0.0,0.0,1.88737914186277e-15,1.88737914186277e-15,0.0,0.0,Same
+5,HybridOnly,5,ER,66,Independent chaos,Temporal-burst chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+5,HybridOnly,5,ER,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+5,HybridOnly,5,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,5,ER,66,Cluster-Laplacian chaos,Independent chaos,0.08,0.08,0.174326374027387,0.174326374027387,0.0,0.0,Same
+5,HybridOnly,5,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.48769885299771e-14,1.48769885299771e-14,0.0,0.0,Same
+5,HybridOnly,5,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.01,0.01,0.0222530126167928,0.0222530126167928,0.0,0.0,Same
+5,HybridOnly,5,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.01,0.01,0.0217245581172991,0.0217245581172991,0.0,0.0,Same
+5,HybridOnly,5,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.0406898435397277,0.0406898435397277,0.0,0.0,Same
+5,HybridOnly,5,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+5,HybridOnly,5,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,5,WS,66,Independent chaos,Independent chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,5,WS,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+5,HybridOnly,5,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+5,HybridOnly,5,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+5,HybridOnly,5,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+5,HybridOnly,5,WS,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,5,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,5,WS,66,Cluster-Laplacian chaos,Independent chaos,0.03,0.03,0.057684061159286,0.057684061159286,0.0,0.0,Same
+5,HybridOnly,5,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+5,HybridOnly,5,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+5,HybridOnly,5,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.03,0.03,0.0579767092436511,0.0579767092436511,0.0,0.0,Same
+5,HybridOnly,5,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+5,HybridOnly,5,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,5,BA,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,5,BA,66,Independent chaos,Independent chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+5,HybridOnly,5,BA,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.65423230669148e-14,1.65423230669148e-14,0.0,0.0,Same
+5,HybridOnly,5,BA,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+5,HybridOnly,5,BA,66,Independent chaos,Centrality-localized chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+5,HybridOnly,5,BA,66,Independent chaos,Temporal-burst chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+5,HybridOnly,5,BA,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+5,HybridOnly,5,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,5,BA,66,Cluster-Laplacian chaos,Independent chaos,0.03,0.03,0.0522972950462841,0.0522972950462841,0.0,0.0,Same
+5,HybridOnly,5,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.65423230669148e-14,1.65423230669148e-14,0.0,0.0,Same
+5,HybridOnly,5,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+5,HybridOnly,5,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+5,HybridOnly,5,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.03,0.03,0.0552411396717982,0.0552411396717982,0.0,0.0,Same
+5,HybridOnly,5,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+5,HybridOnly,6,ER,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+5,HybridOnly,6,ER,66,Independent chaos,Independent chaos,0.01,0.01,0.0225948088723646,0.0225948088723646,0.0,0.0,Same
+5,HybridOnly,6,ER,66,Independent chaos,Cluster-Laplacian chaos,0.01,0.01,0.0185513556630297,0.0185513556630297,0.0,0.0,Same
+5,HybridOnly,6,ER,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.0207889733077851,0.0207889733077851,0.0,0.0,Same
+5,HybridOnly,6,ER,66,Independent chaos,Centrality-localized chaos,0.01,0.01,0.0215106388750299,0.0215106388750299,0.0,0.0,Same
+5,HybridOnly,6,ER,66,Independent chaos,Temporal-burst chaos,0.01,0.01,0.0219018387141842,0.0219018387141842,0.0,0.0,Same
+5,HybridOnly,6,ER,66,Independent chaos,Signed-dual-lobe chaos,0.07,0.06,0.179170720681968,0.156857715574266,0.010000000000000009,0.022313005107701983,Worse
+5,HybridOnly,6,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,6,ER,66,Cluster-Laplacian chaos,Independent chaos,0.01,0.01,0.0225948088723646,0.0225948088723646,0.0,0.0,Same
+5,HybridOnly,6,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.57651669496772e-14,1.57651669496772e-14,0.0,0.0,Same
+5,HybridOnly,6,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,2.22044604925031e-16,2.22044604925031e-16,0.0,0.0,Same
+5,HybridOnly,6,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-1.33226762955019e-15,-1.33226762955019e-15,0.0,0.0,Same
+5,HybridOnly,6,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+5,HybridOnly,6,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.06,0.06,0.164230496741403,0.164230496741404,0.0,-9.992007221626409e-16,Same
+5,HybridOnly,6,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,6,WS,66,Independent chaos,Independent chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+5,HybridOnly,6,WS,66,Independent chaos,Cluster-Laplacian chaos,0.53,0.53,0.855602510241959,0.855602510241959,0.0,0.0,Same
+5,HybridOnly,6,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+5,HybridOnly,6,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+5,HybridOnly,6,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,6,WS,66,Independent chaos,Signed-dual-lobe chaos,0.39,0.39,0.680574924286412,0.680574924286412,0.0,0.0,Same
+5,HybridOnly,6,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,6,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+5,HybridOnly,6,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,-2.88657986402541e-15,-2.88657986402541e-15,0.0,0.0,Same
+5,HybridOnly,6,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+5,HybridOnly,6,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+5,HybridOnly,6,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,6,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,-1.11022302462516e-15,-1.11022302462516e-15,0.0,0.0,Same
+5,HybridOnly,6,BA,66,Independent chaos,Neutral unit OD,0.04,0.04,0.0979797979797979,0.0979797979797979,0.0,0.0,Same
+5,HybridOnly,6,BA,66,Independent chaos,Independent chaos,0.03,0.03,0.0827932253679237,0.0827932253679237,0.0,0.0,Same
+5,HybridOnly,6,BA,66,Independent chaos,Cluster-Laplacian chaos,0.03,0.03,0.0812781079084732,0.0812781079084732,0.0,0.0,Same
+5,HybridOnly,6,BA,66,Independent chaos,Mixed independent-cluster chaos,0.03,0.03,0.0824770420457984,0.0824770420457984,0.0,0.0,Same
+5,HybridOnly,6,BA,66,Independent chaos,Centrality-localized chaos,0.03,0.03,0.0818900246219,0.0818900246219,0.0,0.0,Same
+5,HybridOnly,6,BA,66,Independent chaos,Temporal-burst chaos,0.03,0.03,0.0815005470330983,0.0815005470330983,0.0,0.0,Same
+5,HybridOnly,6,BA,66,Independent chaos,Signed-dual-lobe chaos,0.05,0.05,0.116948798773325,0.116948798773325,0.0,0.0,Same
+5,HybridOnly,6,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+5,HybridOnly,6,BA,66,Cluster-Laplacian chaos,Independent chaos,0.08,0.08,0.167497569755718,0.167497569755718,0.0,0.0,Same
+5,HybridOnly,6,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.46549439250521e-14,1.46549439250521e-14,0.0,0.0,Same
+5,HybridOnly,6,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+5,HybridOnly,6,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.03,0.03,0.0818900246219,0.0818900246219,0.0,0.0,Same
+5,HybridOnly,6,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.043603584383322,0.043603584383322,0.0,0.0,Same
+5,HybridOnly,6,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.01,0.01,0.0210757106645799,0.0210757106645799,0.0,0.0,Same
+6,NoTerminalGuard,2,ER,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+6,NoTerminalGuard,2,ER,66,Independent chaos,Independent chaos,0.04,0.04,0.1085746421406,0.1085746421406,0.0,0.0,Same
+6,NoTerminalGuard,2,ER,66,Independent chaos,Cluster-Laplacian chaos,0.02,0.02,0.0424603306518302,0.0424603306518302,0.0,0.0,Same
+6,NoTerminalGuard,2,ER,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.020788973307786,0.020788973307786,0.0,0.0,Same
+6,NoTerminalGuard,2,ER,66,Independent chaos,Centrality-localized chaos,0.02,0.02,0.0446938736150604,0.0446938736150604,0.0,0.0,Same
+6,NoTerminalGuard,2,ER,66,Independent chaos,Temporal-burst chaos,0.02,0.02,0.0436594630887505,0.0436594630887505,0.0,0.0,Same
+6,NoTerminalGuard,2,ER,66,Independent chaos,Signed-dual-lobe chaos,0.1,0.1,0.250998999309208,0.250998999309208,0.0,0.0,Same
+6,NoTerminalGuard,2,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.2,0.2,0.453535353535354,0.453535353535354,0.0,0.0,Same
+6,NoTerminalGuard,2,ER,66,Cluster-Laplacian chaos,Independent chaos,0.24,0.24,0.452756271503747,0.452756271503747,0.0,0.0,Same
+6,NoTerminalGuard,2,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.26,0.26,0.570123276447631,0.570123276447631,0.0,0.0,Same
+6,NoTerminalGuard,2,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.35,0.35,0.67395317089399,0.67395317089399,0.0,0.0,Same
+6,NoTerminalGuard,2,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.17,0.17,0.313377764201973,0.313377764201973,0.0,0.0,Same
+6,NoTerminalGuard,2,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.13,0.13,0.24007952031149,0.24007952031149,0.0,0.0,Same
+6,NoTerminalGuard,2,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.19,0.19,0.436464972344274,0.436464972344274,0.0,0.0,Same
+6,NoTerminalGuard,2,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,2,WS,66,Independent chaos,Independent chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+6,NoTerminalGuard,2,WS,66,Independent chaos,Cluster-Laplacian chaos,0.14,0.14,0.300431722719385,0.300431722719385,0.0,0.0,Same
+6,NoTerminalGuard,2,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+6,NoTerminalGuard,2,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+6,NoTerminalGuard,2,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+6,NoTerminalGuard,2,WS,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,2,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,2,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+6,NoTerminalGuard,2,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.06581410364015e-14,1.06581410364015e-14,0.0,0.0,Same
+6,NoTerminalGuard,2,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+6,NoTerminalGuard,2,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+6,NoTerminalGuard,2,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+6,NoTerminalGuard,2,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,2,BA,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,2,BA,66,Independent chaos,Independent chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+6,NoTerminalGuard,2,BA,66,Independent chaos,Cluster-Laplacian chaos,0.01,0.01,0.0241353681333578,0.0241353681333578,0.0,0.0,Same
+6,NoTerminalGuard,2,BA,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+6,NoTerminalGuard,2,BA,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+6,NoTerminalGuard,2,BA,66,Independent chaos,Temporal-burst chaos,0.0,0.0,1.33226762955019e-15,1.33226762955019e-15,0.0,0.0,Same
+6,NoTerminalGuard,2,BA,66,Independent chaos,Signed-dual-lobe chaos,0.01,0.01,0.0262593756503213,0.0262593756503213,0.0,0.0,Same
+6,NoTerminalGuard,2,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,2,BA,66,Cluster-Laplacian chaos,Independent chaos,0.07,0.07,0.11763733639531,0.11763733639531,0.0,0.0,Same
+6,NoTerminalGuard,2,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.57651669496772e-14,1.57651669496772e-14,0.0,0.0,Same
+6,NoTerminalGuard,2,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+6,NoTerminalGuard,2,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.02,0.02,0.0385572713456694,0.0385572713456694,0.0,0.0,Same
+6,NoTerminalGuard,2,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.0381188950312817,0.0381188950312817,0.0,0.0,Same
+6,NoTerminalGuard,2,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+6,NoTerminalGuard,3,ER,66,Independent chaos,Neutral unit OD,0.02,0.02,0.0397979797979798,0.0397979797979798,0.0,0.0,Same
+6,NoTerminalGuard,3,ER,66,Independent chaos,Independent chaos,0.03,0.03,0.0529690166525489,0.0529690166525489,0.0,0.0,Same
+6,NoTerminalGuard,3,ER,66,Independent chaos,Cluster-Laplacian chaos,0.02,0.02,0.0346000934955033,0.0346000934955033,0.0,0.0,Same
+6,NoTerminalGuard,3,ER,66,Independent chaos,Mixed independent-cluster chaos,0.02,0.02,0.0350301436453959,0.0350301436453959,0.0,0.0,Same
+6,NoTerminalGuard,3,ER,66,Independent chaos,Centrality-localized chaos,0.03,0.03,0.0540254703612936,0.0540254703612936,0.0,0.0,Same
+6,NoTerminalGuard,3,ER,66,Independent chaos,Temporal-burst chaos,0.02,0.02,0.0378014136666026,0.0378014136666026,0.0,0.0,Same
+6,NoTerminalGuard,3,ER,66,Independent chaos,Signed-dual-lobe chaos,0.02,0.02,0.0360688755539965,0.0360688755539965,0.0,0.0,Same
+6,NoTerminalGuard,3,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,3,ER,66,Cluster-Laplacian chaos,Independent chaos,0.03,0.03,0.0529690166525489,0.0529690166525489,0.0,0.0,Same
+6,NoTerminalGuard,3,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.57651669496772e-14,1.57651669496772e-14,0.0,0.0,Same
+6,NoTerminalGuard,3,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+6,NoTerminalGuard,3,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+6,NoTerminalGuard,3,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.01,0.01,0.0231520672320717,0.0231520672320717,0.0,0.0,Same
+6,NoTerminalGuard,3,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+6,NoTerminalGuard,3,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,3,WS,66,Independent chaos,Independent chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+6,NoTerminalGuard,3,WS,66,Independent chaos,Cluster-Laplacian chaos,0.49,0.49,0.858364425161268,0.858364425161268,0.0,0.0,Same
+6,NoTerminalGuard,3,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+6,NoTerminalGuard,3,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+6,NoTerminalGuard,3,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+6,NoTerminalGuard,3,WS,66,Independent chaos,Signed-dual-lobe chaos,0.05,0.05,0.115424463084916,0.115424463084916,0.0,0.0,Same
+6,NoTerminalGuard,3,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,3,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+6,NoTerminalGuard,3,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,9.88098491916389e-15,9.88098491916389e-15,0.0,0.0,Same
+6,NoTerminalGuard,3,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+6,NoTerminalGuard,3,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+6,NoTerminalGuard,3,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+6,NoTerminalGuard,3,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.05,0.05,0.115424463084916,0.115424463084916,0.0,0.0,Same
+6,NoTerminalGuard,3,BA,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,3,BA,66,Independent chaos,Independent chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+6,NoTerminalGuard,3,BA,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+6,NoTerminalGuard,3,BA,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+6,NoTerminalGuard,3,BA,66,Independent chaos,Centrality-localized chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+6,NoTerminalGuard,3,BA,66,Independent chaos,Temporal-burst chaos,0.0,0.0,2.22044604925031e-16,2.22044604925031e-16,0.0,0.0,Same
+6,NoTerminalGuard,3,BA,66,Independent chaos,Signed-dual-lobe chaos,0.01,0.01,0.0232243432246462,0.0232243432246462,0.0,0.0,Same
+6,NoTerminalGuard,3,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,3,BA,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+6,NoTerminalGuard,3,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+6,NoTerminalGuard,3,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+6,NoTerminalGuard,3,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+6,NoTerminalGuard,3,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,2.22044604925031e-16,2.22044604925031e-16,0.0,0.0,Same
+6,NoTerminalGuard,3,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+6,NoTerminalGuard,4,ER,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+6,NoTerminalGuard,4,ER,66,Independent chaos,Independent chaos,0.01,0.01,0.014447205958417,0.014447205958417,0.0,0.0,Same
+6,NoTerminalGuard,4,ER,66,Independent chaos,Cluster-Laplacian chaos,0.02,0.02,0.040137987855644,0.040137987855644,0.0,0.0,Same
+6,NoTerminalGuard,4,ER,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.014688035821498,0.014688035821498,0.0,0.0,Same
+6,NoTerminalGuard,4,ER,66,Independent chaos,Centrality-localized chaos,0.01,0.01,0.0169177322373306,0.0169177322373306,0.0,0.0,Same
+6,NoTerminalGuard,4,ER,66,Independent chaos,Temporal-burst chaos,0.01,0.01,0.0143270485505643,0.0143270485505643,0.0,0.0,Same
+6,NoTerminalGuard,4,ER,66,Independent chaos,Signed-dual-lobe chaos,0.03,0.03,0.0648413478746926,0.0648413478746926,0.0,0.0,Same
+6,NoTerminalGuard,4,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+6,NoTerminalGuard,4,ER,66,Cluster-Laplacian chaos,Independent chaos,0.02,0.02,0.030999302406744,0.030999302406744,0.0,0.0,Same
+6,NoTerminalGuard,4,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.01,0.01,0.0241353681333576,0.0241353681333576,0.0,0.0,Same
+6,NoTerminalGuard,4,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.01,0.01,0.0201843777531486,0.0201843777531486,0.0,0.0,Same
+6,NoTerminalGuard,4,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.01,0.01,0.0181415102590474,0.0181415102590474,0.0,0.0,Same
+6,NoTerminalGuard,4,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.01,0.01,0.0181076905791152,0.0181076905791152,0.0,0.0,Same
+6,NoTerminalGuard,4,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.03,0.03,0.063783263752077,0.063783263752077,0.0,0.0,Same
+6,NoTerminalGuard,4,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,4,WS,66,Independent chaos,Independent chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+6,NoTerminalGuard,4,WS,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,5.10702591327572e-15,5.10702591327572e-15,0.0,0.0,Same
+6,NoTerminalGuard,4,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+6,NoTerminalGuard,4,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+6,NoTerminalGuard,4,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+6,NoTerminalGuard,4,WS,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+6,NoTerminalGuard,4,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,4,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+6,NoTerminalGuard,4,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,5.10702591327572e-15,5.10702591327572e-15,0.0,0.0,Same
+6,NoTerminalGuard,4,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+6,NoTerminalGuard,4,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+6,NoTerminalGuard,4,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,8.88178419700125e-16,8.88178419700125e-16,0.0,0.0,Same
+6,NoTerminalGuard,4,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+6,NoTerminalGuard,4,BA,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+6,NoTerminalGuard,4,BA,66,Independent chaos,Independent chaos,0.01,0.01,0.0139923090706475,0.0139923090706475,0.0,0.0,Same
+6,NoTerminalGuard,4,BA,66,Independent chaos,Cluster-Laplacian chaos,0.02,0.02,0.0424603306518305,0.0424603306518305,0.0,0.0,Same
+6,NoTerminalGuard,4,BA,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.0156514533108202,0.0156514533108202,0.0,0.0,Same
+6,NoTerminalGuard,4,BA,66,Independent chaos,Centrality-localized chaos,0.01,0.01,0.0156401838370173,0.0156401838370173,0.0,0.0,Same
+6,NoTerminalGuard,4,BA,66,Independent chaos,Temporal-burst chaos,0.01,0.01,0.0152873861451992,0.0152873861451992,0.0,0.0,Same
+6,NoTerminalGuard,4,BA,66,Independent chaos,Signed-dual-lobe chaos,0.02,0.02,0.0427900440402048,0.0427900440402048,0.0,0.0,Same
+6,NoTerminalGuard,4,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,4,BA,66,Cluster-Laplacian chaos,Independent chaos,0.04,0.04,0.0808407843831046,0.0808407843831046,0.0,0.0,Same
+6,NoTerminalGuard,4,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.35447209004269e-14,1.35447209004269e-14,0.0,0.0,Same
+6,NoTerminalGuard,4,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+6,NoTerminalGuard,4,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.01,0.01,0.0241830737217117,0.0241830737217117,0.0,0.0,Same
+6,NoTerminalGuard,4,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.0443485011194631,0.0443485011194631,0.0,0.0,Same
+6,NoTerminalGuard,4,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+6,NoTerminalGuard,5,ER,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,5,ER,66,Independent chaos,Independent chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+6,NoTerminalGuard,5,ER,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.48769885299771e-14,1.48769885299771e-14,0.0,0.0,Same
+6,NoTerminalGuard,5,ER,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+6,NoTerminalGuard,5,ER,66,Independent chaos,Centrality-localized chaos,0.0,0.0,1.88737914186277e-15,1.88737914186277e-15,0.0,0.0,Same
+6,NoTerminalGuard,5,ER,66,Independent chaos,Temporal-burst chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+6,NoTerminalGuard,5,ER,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+6,NoTerminalGuard,5,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,5,ER,66,Cluster-Laplacian chaos,Independent chaos,0.08,0.08,0.174326374027387,0.174326374027387,0.0,0.0,Same
+6,NoTerminalGuard,5,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.48769885299771e-14,1.48769885299771e-14,0.0,0.0,Same
+6,NoTerminalGuard,5,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.01,0.01,0.0222530126167928,0.0222530126167928,0.0,0.0,Same
+6,NoTerminalGuard,5,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.01,0.01,0.0217245581172991,0.0217245581172991,0.0,0.0,Same
+6,NoTerminalGuard,5,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.0406898435397277,0.0406898435397277,0.0,0.0,Same
+6,NoTerminalGuard,5,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+6,NoTerminalGuard,5,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,5,WS,66,Independent chaos,Independent chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,5,WS,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+6,NoTerminalGuard,5,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+6,NoTerminalGuard,5,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+6,NoTerminalGuard,5,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+6,NoTerminalGuard,5,WS,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,5,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,5,WS,66,Cluster-Laplacian chaos,Independent chaos,0.03,0.03,0.057684061159286,0.057684061159286,0.0,0.0,Same
+6,NoTerminalGuard,5,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.28785870856518e-14,1.28785870856518e-14,0.0,0.0,Same
+6,NoTerminalGuard,5,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,-2.22044604925031e-16,-2.22044604925031e-16,0.0,0.0,Same
+6,NoTerminalGuard,5,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.03,0.03,0.0579767092436511,0.0579767092436511,0.0,0.0,Same
+6,NoTerminalGuard,5,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,1.11022302462516e-15,1.11022302462516e-15,0.0,0.0,Same
+6,NoTerminalGuard,5,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,5,BA,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,5,BA,66,Independent chaos,Independent chaos,0.0,0.0,-6.66133814775094e-16,-6.66133814775094e-16,0.0,0.0,Same
+6,NoTerminalGuard,5,BA,66,Independent chaos,Cluster-Laplacian chaos,0.0,0.0,1.65423230669148e-14,1.65423230669148e-14,0.0,0.0,Same
+6,NoTerminalGuard,5,BA,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+6,NoTerminalGuard,5,BA,66,Independent chaos,Centrality-localized chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+6,NoTerminalGuard,5,BA,66,Independent chaos,Temporal-burst chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+6,NoTerminalGuard,5,BA,66,Independent chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+6,NoTerminalGuard,5,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,5,BA,66,Cluster-Laplacian chaos,Independent chaos,0.03,0.03,0.0522972950462841,0.0522972950462841,0.0,0.0,Same
+6,NoTerminalGuard,5,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.65423230669148e-14,1.65423230669148e-14,0.0,0.0,Same
+6,NoTerminalGuard,5,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+6,NoTerminalGuard,5,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-4.44089209850063e-16,-4.44089209850063e-16,0.0,0.0,Same
+6,NoTerminalGuard,5,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.03,0.03,0.0552411396717982,0.0552411396717982,0.0,0.0,Same
+6,NoTerminalGuard,5,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+6,NoTerminalGuard,6,ER,66,Independent chaos,Neutral unit OD,0.01,0.01,0.02,0.02,0.0,0.0,Same
+6,NoTerminalGuard,6,ER,66,Independent chaos,Independent chaos,0.01,0.01,0.0225948088723646,0.0225948088723646,0.0,0.0,Same
+6,NoTerminalGuard,6,ER,66,Independent chaos,Cluster-Laplacian chaos,0.01,0.01,0.0185513556630297,0.0185513556630297,0.0,0.0,Same
+6,NoTerminalGuard,6,ER,66,Independent chaos,Mixed independent-cluster chaos,0.01,0.01,0.0207889733077851,0.0207889733077851,0.0,0.0,Same
+6,NoTerminalGuard,6,ER,66,Independent chaos,Centrality-localized chaos,0.01,0.01,0.0215106388750299,0.0215106388750299,0.0,0.0,Same
+6,NoTerminalGuard,6,ER,66,Independent chaos,Temporal-burst chaos,0.01,0.01,0.0219018387141842,0.0219018387141842,0.0,0.0,Same
+6,NoTerminalGuard,6,ER,66,Independent chaos,Signed-dual-lobe chaos,0.06,0.06,0.156857715574266,0.156857715574266,0.0,0.0,Same
+6,NoTerminalGuard,6,ER,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,6,ER,66,Cluster-Laplacian chaos,Independent chaos,0.01,0.01,0.0225948088723646,0.0225948088723646,0.0,0.0,Same
+6,NoTerminalGuard,6,ER,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.57651669496772e-14,1.57651669496772e-14,0.0,0.0,Same
+6,NoTerminalGuard,6,ER,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,2.22044604925031e-16,2.22044604925031e-16,0.0,0.0,Same
+6,NoTerminalGuard,6,ER,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-1.33226762955019e-15,-1.33226762955019e-15,0.0,0.0,Same
+6,NoTerminalGuard,6,ER,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+6,NoTerminalGuard,6,ER,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.06,0.06,0.164230496741404,0.164230496741404,0.0,0.0,Same
+6,NoTerminalGuard,6,WS,66,Independent chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,6,WS,66,Independent chaos,Independent chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+6,NoTerminalGuard,6,WS,66,Independent chaos,Cluster-Laplacian chaos,0.53,0.53,0.855602510241959,0.855602510241959,0.0,0.0,Same
+6,NoTerminalGuard,6,WS,66,Independent chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+6,NoTerminalGuard,6,WS,66,Independent chaos,Centrality-localized chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+6,NoTerminalGuard,6,WS,66,Independent chaos,Temporal-burst chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,6,WS,66,Independent chaos,Signed-dual-lobe chaos,0.39,0.39,0.680574924286412,0.680574924286412,0.0,0.0,Same
+6,NoTerminalGuard,6,WS,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,6,WS,66,Cluster-Laplacian chaos,Independent chaos,0.0,0.0,3.33066907387547e-16,3.33066907387547e-16,0.0,0.0,Same
+6,NoTerminalGuard,6,WS,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,-2.88657986402541e-15,-2.88657986402541e-15,0.0,0.0,Same
+6,NoTerminalGuard,6,WS,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,7.7715611723761e-16,7.7715611723761e-16,0.0,0.0,Same
+6,NoTerminalGuard,6,WS,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.0,0.0,-8.88178419700125e-16,-8.88178419700125e-16,0.0,0.0,Same
+6,NoTerminalGuard,6,WS,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,6,WS,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.0,0.0,-1.11022302462516e-15,-1.11022302462516e-15,0.0,0.0,Same
+6,NoTerminalGuard,6,BA,66,Independent chaos,Neutral unit OD,0.04,0.04,0.0979797979797979,0.0979797979797979,0.0,0.0,Same
+6,NoTerminalGuard,6,BA,66,Independent chaos,Independent chaos,0.03,0.03,0.0827932253679237,0.0827932253679237,0.0,0.0,Same
+6,NoTerminalGuard,6,BA,66,Independent chaos,Cluster-Laplacian chaos,0.03,0.03,0.0812781079084732,0.0812781079084732,0.0,0.0,Same
+6,NoTerminalGuard,6,BA,66,Independent chaos,Mixed independent-cluster chaos,0.03,0.03,0.0824770420457984,0.0824770420457984,0.0,0.0,Same
+6,NoTerminalGuard,6,BA,66,Independent chaos,Centrality-localized chaos,0.03,0.03,0.0818900246219,0.0818900246219,0.0,0.0,Same
+6,NoTerminalGuard,6,BA,66,Independent chaos,Temporal-burst chaos,0.03,0.03,0.0815005470330983,0.0815005470330983,0.0,0.0,Same
+6,NoTerminalGuard,6,BA,66,Independent chaos,Signed-dual-lobe chaos,0.05,0.05,0.116948798773325,0.116948798773325,0.0,0.0,Same
+6,NoTerminalGuard,6,BA,66,Cluster-Laplacian chaos,Neutral unit OD,0.0,0.0,0.0,0.0,0.0,0.0,Same
+6,NoTerminalGuard,6,BA,66,Cluster-Laplacian chaos,Independent chaos,0.08,0.08,0.167497569755718,0.167497569755718,0.0,0.0,Same
+6,NoTerminalGuard,6,BA,66,Cluster-Laplacian chaos,Cluster-Laplacian chaos,0.0,0.0,1.46549439250521e-14,1.46549439250521e-14,0.0,0.0,Same
+6,NoTerminalGuard,6,BA,66,Cluster-Laplacian chaos,Mixed independent-cluster chaos,0.0,0.0,5.55111512312578e-16,5.55111512312578e-16,0.0,0.0,Same
+6,NoTerminalGuard,6,BA,66,Cluster-Laplacian chaos,Centrality-localized chaos,0.03,0.03,0.0818900246219,0.0818900246219,0.0,0.0,Same
+6,NoTerminalGuard,6,BA,66,Cluster-Laplacian chaos,Temporal-burst chaos,0.02,0.02,0.043603584383322,0.043603584383322,0.0,0.0,Same
+6,NoTerminalGuard,6,BA,66,Cluster-Laplacian chaos,Signed-dual-lobe chaos,0.01,0.01,0.0210757106645799,0.0210757106645799,0.0,0.0,Same

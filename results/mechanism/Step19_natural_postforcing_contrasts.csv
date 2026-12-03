@@ -1,0 +1,9 @@
+TriggerSource,Metric,BaselineForcing,Contrast,NetworkCount,MeanDifference,CILower95,CIUpper95,ExactSignFlipP,HolmAdjustedP,PositiveNetworkCount,ZeroNetworkCount,NegativeNetworkCount
+Independent chaos,Final failed fraction,Neutral unit OD,Cluster-sync post-forcing - Neutral unit OD,30,0.152365740740741,0.139800347222222,0.165620601851852,1.86264514923096e-09,1.49011611938477e-08,30,0,0
+Independent chaos,Final failed fraction,Independent chaos,Cluster-sync post-forcing - Independent chaos,30,0.0627962962962963,0.0533842592592593,0.0726255787037037,2.75671482086182e-07,1.10268592834473e-06,27,0,3
+Independent chaos,Secondary fraction among survivors,Neutral unit OD,Cluster-sync post-forcing - Neutral unit OD,30,0.156336488663315,0.143299224778397,0.1699881857982,1.86264514923096e-09,1.49011611938477e-08,30,0,0
+Independent chaos,Secondary fraction among survivors,Independent chaos,Cluster-sync post-forcing - Independent chaos,30,0.0632632407176114,0.0537041280684173,0.0731242489791445,3.59490513801575e-07,1.10268592834473e-06,27,0,3
+Cluster-sync chaos,Final failed fraction,Neutral unit OD,Cluster-sync post-forcing - Neutral unit OD,30,0.0274305555555556,0.0217824074074074,0.0330325231481481,6.14672899246216e-07,1.22934579849243e-06,27,0,3
+Cluster-sync chaos,Final failed fraction,Independent chaos,Cluster-sync post-forcing - Independent chaos,30,-0.0628194444444444,-0.0704032407407408,-0.055175462962963,1.86264514923096e-09,1.49011611938477e-08,0,0,30
+Cluster-sync chaos,Secondary fraction among survivors,Neutral unit OD,Cluster-sync post-forcing - Neutral unit OD,30,0.0281222449603244,0.0220474236651113,0.0341727534521125,1.83843076229095e-06,1.83843076229095e-06,27,0,3
+Cluster-sync chaos,Secondary fraction among survivors,Independent chaos,Cluster-sync post-forcing - Independent chaos,30,-0.0645116559926247,-0.0724782106960187,-0.0567949425894646,1.86264514923096e-09,1.49011611938477e-08,0,0,30

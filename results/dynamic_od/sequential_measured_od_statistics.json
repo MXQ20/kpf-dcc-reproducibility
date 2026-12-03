@@ -1,0 +1,147 @@
+{
+  "Protocol": "sequential-measured-od-k7-v1",
+  "Tolerance": 1e-10,
+  "BootstrapReplicates": 10000,
+  "BootstrapSeed": 20261126,
+  "BootstrapUnit": "whole observed day, paired across arms",
+  "Networks": {
+    "Abilene": {
+      "ScenarioCount": 48,
+      "AnchorCount": 24,
+      "WindowCount": 12,
+      "UniformFailureMean": 0.2135416666666667,
+      "UniformServiceLossMean": 0.4736087741613235,
+      "TrajectoryAudit": {
+        "TrajectoryRowCount": 1728,
+        "TrajectoryCount": 144,
+        "FailureMonotonicityViolations": 0,
+        "TimestampOrderViolations": 0
+      },
+      "Arms": {
+        "Standard KPF-DCC": {
+          "ScenarioCount": 48,
+          "FailureMean": 0.1284722222222222,
+          "ServiceLossMean": 0.3155878431045584,
+          "FailureBenefit": 0.08506944444444446,
+          "ServiceBenefit": 0.15802093105676512,
+          "FailureAUCBenefit": 0.10214120370370373,
+          "ServiceAUCBenefit": 0.19862686163005827,
+          "FailureBenefitCI95": [
+            0.05555555555555555,
+            0.11284722222222225
+          ],
+          "ServiceBenefitCI95": [
+            0.0844138247346508,
+            0.22944557476908056
+          ],
+          "EitherAdverseCount": 9,
+          "JointAdverseCount": 4,
+          "WorstFailureHarm": 0.4166666666666667,
+          "WorstServiceHarm": 0.6087249330057091,
+          "FailureHarmCVaR95": 0.22222222222222188,
+          "ServiceHarmCVaR95": 0.3935059935857044,
+          "ActionScenarioCount": 48,
+          "AbstentionScenarioCount": 1,
+          "MeanUsedBudget": 0.8226243027342125,
+          "MeanRuntimeSeconds": 0.050750927083333335
+        },
+        "KPF-DCC with K7": {
+          "ScenarioCount": 48,
+          "FailureMean": 0.17708333333333334,
+          "ServiceLossMean": 0.391652294714324,
+          "FailureBenefit": 0.03645833333333335,
+          "ServiceBenefit": 0.08195647944699942,
+          "FailureAUCBenefit": 0.042968750000000056,
+          "ServiceAUCBenefit": 0.09314841856948763,
+          "FailureBenefitCI95": [
+            0.017361111111111105,
+            0.0538194444444445
+          ],
+          "ServiceBenefitCI95": [
+            0.03812777407259441,
+            0.12505589283782675
+          ],
+          "EitherAdverseCount": 3,
+          "JointAdverseCount": 2,
+          "WorstFailureHarm": 0.4166666666666667,
+          "WorstServiceHarm": 0.6087249330057091,
+          "FailureHarmCVaR95": 0.16666666666666655,
+          "ServiceHarmCVaR95": 0.28042503288555604,
+          "ActionScenarioCount": 47,
+          "AbstentionScenarioCount": 9,
+          "MeanUsedBudget": 1.0491060369761018,
+          "MeanRuntimeSeconds": 0.14363557916666667
+        }
+      }
+    },
+    "GEANT": {
+      "ScenarioCount": 48,
+      "AnchorCount": 24,
+      "WindowCount": 4,
+      "UniformFailureMean": 0.309659090909091,
+      "UniformServiceLossMean": 0.3376641373975316,
+      "TrajectoryAudit": {
+        "TrajectoryRowCount": 576,
+        "TrajectoryCount": 144,
+        "FailureMonotonicityViolations": 0,
+        "TimestampOrderViolations": 0
+      },
+      "Arms": {
+        "Standard KPF-DCC": {
+          "ScenarioCount": 48,
+          "FailureMean": 0.2518939393939394,
+          "ServiceLossMean": 0.34296760789463526,
+          "FailureBenefit": 0.0577651515151516,
+          "ServiceBenefit": -0.005303470497103724,
+          "FailureAUCBenefit": 0.08309659090909095,
+          "ServiceAUCBenefit": 0.026666450017362456,
+          "FailureBenefitCI95": [
+            0.017992424242424348,
+            0.09185606060606066
+          ],
+          "ServiceBenefitCI95": [
+            -0.09159480460438314,
+            0.06284053864781641
+          ],
+          "EitherAdverseCount": 9,
+          "JointAdverseCount": 5,
+          "WorstFailureHarm": 0.272727272727272,
+          "WorstServiceHarm": 0.776968343635328,
+          "FailureHarmCVaR95": 0.227272727272727,
+          "ServiceHarmCVaR95": 0.739123955768923,
+          "ActionScenarioCount": 48,
+          "AbstentionScenarioCount": 35,
+          "MeanUsedBudget": 0.5261912398100077,
+          "MeanRuntimeSeconds": 0.3392932166666667
+        },
+        "KPF-DCC with K7": {
+          "ScenarioCount": 48,
+          "FailureMean": 0.2793560606060606,
+          "ServiceLossMean": 0.30470519227148934,
+          "FailureBenefit": 0.03030303030303036,
+          "ServiceBenefit": 0.03295894512604223,
+          "FailureAUCBenefit": 0.036931818181818225,
+          "ServiceAUCBenefit": 0.039086830704690954,
+          "FailureBenefitCI95": [
+            0.016098484848484893,
+            0.04545454545454556
+          ],
+          "ServiceBenefitCI95": [
+            0.011408199044659551,
+            0.05795270266751114
+          ],
+          "EitherAdverseCount": 3,
+          "JointAdverseCount": 1,
+          "WorstFailureHarm": 0.09090909090909105,
+          "WorstServiceHarm": 0.07631603300797807,
+          "FailureHarmCVaR95": 0.03030303030303035,
+          "ServiceHarmCVaR95": 0.032314231290176375,
+          "ActionScenarioCount": 48,
+          "AbstentionScenarioCount": 27,
+          "MeanUsedBudget": 0.36613511079429323,
+          "MeanRuntimeSeconds": 0.7986111520833333
+        }
+      }
+    }
+  }
+}

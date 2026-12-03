@@ -1,0 +1,14 @@
+{
+  "Captured": "2026-11-12T02:29:37.6658231+08:00",
+  "Timezone": "Asia/Shanghai",
+  "OperatingSystem": "Microsoft Windows 11 Home Chinese Edition",
+  "OperatingSystemVersion": "10.0.26200",
+  "CPU": "Intel(R) Core(TM) i7-14700HX",
+  "PhysicalCores": 20,
+  "LogicalCores": 28,
+  "InstalledRAMBytes": 16873545728,
+  "MATLAB": "R2025a 25.1.0.2943329",
+  "ExecutionMode": "One MATLAB process per network; concurrent jobs are permitted only when the exact concurrency is logged.",
+  "MemorySamplingIntervalSeconds": 0.10,
+  "RuntimeInterpretation": "Concurrent-job timing is throughput-oriented and is not a single-core latency claim."
+}

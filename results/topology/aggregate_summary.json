@@ -1,0 +1,43 @@
+{
+  "Protocol": "henon-global-geographic-transfer-v1",
+  "RunId": "geo30-uniformod-20260923-a",
+  "ManifestSHA256": "C3204EFD42517CD52BA25EFE0F8220F06676F0866F515FF7CFC1D8A8A263D9DC",
+  "ODModel": "uniform all-pairs synthetic OD, unordered pair value 1",
+  "Complete": true,
+  "SoftwarePass": true,
+  "NetworkCount": 30,
+  "ScenarioCount": 420,
+  "ScenariosPerNetwork": 14,
+  "DifferenceDirection": "Uniform - Full KPF",
+  "PercentagePointsMultiplier": 100,
+  "ZeroDenominatorPolicy": "Undefined (JSON null; CSV blank), never zero",
+  "JointNonWorseTolerance": 1E-10,
+  "Failure": {
+    "UniformPooledMean": 0.06037324400500796,
+    "FullKPFPooledMean": 0.028535568945721068,
+    "PooledRatioOfMeans": 0.5273474298754918,
+    "PooledRatioStatus": "Defined",
+    "AbsoluteDifferencePP": 3.183767505928689,
+    "ExactTieCount": 241,
+    "StrictNegativeCount": 16,
+    "MinimumDifferencePP": -33.33333333333333,
+    "ZeroUniformDenominatorNetworkCount": 10
+  },
+  "ServiceLoss": {
+    "UniformPooledMean": 0.128677081425274,
+    "FullKPFPooledMean": 0.060651265605430965,
+    "PooledRatioOfMeans": 0.5286552590901538,
+    "PooledRatioStatus": "Defined",
+    "AbsoluteDifferencePP": 6.802581581984304,
+    "ExactTieCount": 237,
+    "StrictNegativeCount": 19,
+    "MinimumDifferencePP": -59.3883002953926,
+    "ZeroUniformDenominatorNetworkCount": 10
+  },
+  "JointNonWorseCount": 401,
+  "JointAdverseCount": 16,
+  "BothExactTieCount": 236,
+  "AnyStrictNegativeCount": 19,
+  "AdverseDefinition": "FailureImprovement < -1e-10 OR ServiceImprovement < -1e-10; numerical zero is a tie",
+  "Inference": "Descriptive paired scenarios; no scenario-level independence or confidence interval assumed"
+}

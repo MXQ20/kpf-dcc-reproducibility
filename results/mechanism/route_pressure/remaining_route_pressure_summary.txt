@@ -1,0 +1,15 @@
+Frozen primary metric: mean positive capacity-normalized excess after inherited-mask rerouting.
+Rows: 4320; networks: 30; snapshots per trigger/network: 72
+Pearson r: 0.082246 [network-bootstrap 95% 0.060177, 0.106221]
+Spearman rho: 0.322445 [network-bootstrap 95% 0.275860, 0.369171]
+Direction accuracy (nonzero x,y): 0.711094 [95% 0.692258, 0.730250]; coverage 0.901389
+Balanced accuracy (positive vs negative outcome, zero excluded): 0.717407
+AUROC (positive vs negative outcome, zero excluded): 0.684922
+Pressure coefficient: 281.563095 pp/unit [95% 220.050635, 378.515414]
+Adjusted R2 base/full/increment: 0.118730 / 0.146633 / 0.027903 [increment 95% 0.020949, 0.037134]
+LOO-network CV R2 base/full: 0.114480 / 0.141786
+LOO-network CV RMSE base/full: 19.322525 / 19.022283 pp
+LOO-network direction accuracy base/full: 0.652799 / 0.654597
+Within-network permutation P (two-sided Pearson): 0.00049975
+Secondary diagnostic Pearson, overload-count fraction: 0.491422
+Secondary diagnostic Pearson, mean utilization: 0.091925

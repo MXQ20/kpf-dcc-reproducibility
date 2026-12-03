@@ -1,0 +1,14 @@
+{
+  "Protocol": "henon-strong-baselines-v1",
+  "EvidenceRole": "BLIND",
+  "SoftwarePass": true,
+  "ComparatorCount": 8,
+  "FullKPFFailure": 0.00869047619047619,
+  "FullKPFServiceLoss": 0.0175707455536032,
+  "FullKPFLowerFailureThanAllEight": false,
+  "FullKPFLowerServiceLossThanAllEight": false,
+  "MinimumRelativeFailureAdvantage": -0.216666666666667,
+  "MaximumRelativeFailureAdvantage": 0.6741071428571433,
+  "MinimumRelativeServiceAdvantage": -0.21732557939280067,
+  "MaximumRelativeServiceAdvantage": 0.6607925943233947
+}

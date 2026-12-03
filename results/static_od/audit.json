@@ -1,0 +1,23 @@
+{
+  "Protocol": "measurement-derived-od-baseline-benchmark-v1",
+  "EvidenceRole": "RETROSPECTIVE_DESCRIPTIVE",
+  "ScenarioCount": 28,
+  "Networks": [
+    "Abilene",
+    "Germany50"
+  ],
+  "Methods": [
+    "Uniform",
+    "Degree",
+    "Load",
+    "Minimax",
+    "CF-3",
+    "KPF-DCC"
+  ],
+  "MaximumUniformMismatch": 4.7184478546569153E-16,
+  "MaximumBudgetExcess": 4.7961634663806763E-14,
+  "SoftwarePass": true,
+  "CF3MeanRuntimeSeconds": 0.18964131071428572,
+  "CoreSource": "code/controller/henon_step24at_current_od_core.m",
+  "ArchivedKPFSource": "results/static_od"
+}

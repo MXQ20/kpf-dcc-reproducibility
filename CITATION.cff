@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software or its released results, please cite this repository."
+title: "KPF-DCC reproducibility files"
+type: software
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+authors:
+  - family-names: Ma
+    given-names: Xinqi
+  - family-names: Li
+    given-names: Yongxin
+    email: yxlinuist@163.com
+  - family-names: Lei
+    given-names: Tengfei
+  - family-names: Jafari
+    given-names: Sajad
+  - family-names: Kapitaniak
+    given-names: Tomasz
+  - family-names: Li
+    given-names: Chunbiao
+  - family-names: Zhang
+    given-names: Sen
+  - family-names: Yao
+    given-names: Yanchang
+  - family-names: Xu
+    given-names: Weiyao
+  - family-names: Liu
+    given-names: Qinghao
+keywords:
+  - cascading failures
+  - communication networks
+  - counterfactual control
+  - origin-destination demand
+  - network resilience

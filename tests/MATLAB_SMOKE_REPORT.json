@@ -1,0 +1,10 @@
+{
+  "Status": "PASS",
+  "CheckedFiles": 9,
+  "CheckedTables": 9,
+  "BlindScenarioCount": 84,
+  "TransferScenarioCount": 420,
+  "TransferAdverseCount": 19,
+  "RunDate": "2026-12-03",
+  "MATLABRelease": "2025a"
+}

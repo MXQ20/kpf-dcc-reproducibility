@@ -1,0 +1,10 @@
+﻿Controller,NetworkID,Topology,HoldoutID,Trigger,Forcing,FailureHarmPP,ServiceHarmPP
+SingleKPF,ER-H01,ER,H01,Independent chaos,Cluster-Laplacian chaos,9.000000000000002,19.82995715701334
+SingleKPF,ER-H01,ER,H01,Independent chaos,Signed-dual-lobe chaos,3.0,9.38973353440056
+SingleKPF,ER-H01,ER,H01,Cluster-Laplacian chaos,Independent chaos,0.9999999999999999,1.1489976799894503
+SingleKPF,BA-H02,BA,H02,Cluster-Laplacian chaos,Independent chaos,12.000000000000002,24.40264220023795
+SingleKPF,BA-H02,BA,H02,Cluster-Laplacian chaos,Temporal-burst chaos,3.0000000000000004,8.582665892622598
+SingleKPF,BA-H03,BA,H03,Cluster-Laplacian chaos,Independent chaos,3.0000000000000004,8.048006779980929
+SingleKPF,BA-H03,BA,H03,Cluster-Laplacian chaos,Temporal-burst chaos,3.0,7.331580768255221
+SingleKPF,BA-H05,BA,H05,Independent chaos,Signed-dual-lobe chaos,0.9999999999999996,5.1509629984446
+SingleKPF,BA-H05,BA,H05,Cluster-Laplacian chaos,Independent chaos,1.9999999999999991,3.1729453217229002

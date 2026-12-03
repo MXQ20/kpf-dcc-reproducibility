@@ -1,0 +1,23 @@
+# MATLAB temporary files
+*.asv
+*.autosave
+slprj/
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+.venv/
+
+# Third-party measured traffic archives and extracted matrices
+data/raw/
+
+# Generated outputs and logs
+**/output/
+tests/output/
+*.log
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

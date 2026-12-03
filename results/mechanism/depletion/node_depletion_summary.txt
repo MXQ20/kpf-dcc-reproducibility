@@ -1,0 +1,15 @@
+Rows: 4320; networks: 30; matched network-snapshot pairs: 2160
+Reconstructed initial-mask node mismatches: 0
+Raw mean delta, Independent trigger: 6.279630 pp
+Raw mean delta, Cluster trigger: -6.281944 pp
+Raw trigger interaction: -12.561574 pp
+Mean removed signed stress, Independent trigger: -0.189605605
+Mean removed signed stress, Cluster trigger: 0.160754893
+Mean depletion gap: 0.350360497
+Base adjusted trigger coefficient: -12.605071 pp
+With depletion, stress coefficient: 42.335928 pp/unit [95% 31.870787, 50.819174]
+With depletion, adjusted trigger coefficient: -27.247588 pp [95% -30.892399, -22.711732]
+Trigger coefficient attenuation: -116.164 %
+R2 base / with depletion: 0.118722 / 0.161548
+Paired outcome-gap vs depletion-gap correlation: 0.023746 [95% -0.030384, 0.073244]
+Paired outcome-gap vs top-k-overlap-gap correlation: 0.087003

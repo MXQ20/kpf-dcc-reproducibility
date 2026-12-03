@@ -1,0 +1,16 @@
+{
+  "EvidenceRole": "PROSPECTIVE_SYNTHETIC_HOLDOUT",
+  "H1Supported": true,
+  "H2Supported": true,
+  "H2PartialSupport": false,
+  "H2Status": "full",
+  "H3Supported": true,
+  "H1PairedAdverseRateDifferenceCI025": -0.07142857142857142,
+  "H1PairedAdverseRateDifferenceCI975": -0.007936507936507936,
+  "NetworkCount": 18,
+  "ScenarioCount": 252,
+  "BootstrapUnit": "network",
+  "BootstrapReplicates": 10000,
+  "BootstrapSeed": 20261113,
+  "InterpretationRule": "Report all three hypotheses independently; no rescue by pooling TopoHub."
+}
