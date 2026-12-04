@@ -81,14 +81,12 @@ The release preserves the original experiment functions and frozen protocol reco
 
 ## Data and code availability statement
 
-A suitable manuscript statement after the repository has received a permanent archive DOI is:
+A suitable manuscript statement is:
 
-> Code, fixed inputs, analysis scripts, scenario-level outputs and measured-OD replay anchors are available at [repository DOI]. The original Abilene and GEANT traffic archives are available from their cited public sources and are not redistributed; source filenames and SHA-256 checksums are provided in the repository.
-
-Replace `[repository DOI]` only after the Zenodo record is published.
+> Code, fixed inputs, analysis scripts, scenario-level outputs and measured-OD replay anchors are available at <https://doi.org/10.5281/zenodo.24788587>. The original Abilene and GEANT traffic archives are available from their cited public sources and are not redistributed; source filenames and SHA-256 checksums are provided in the repository.
 
 ## License and citation
 
 The original software in this repository is released under the MIT License; see `LICENSE`. Third-party network and traffic data remain subject to their original terms and are not relicensed here.
 
-Citation metadata are provided in `CITATION.cff`. The repository DOI can be added after the first permanent archive is published.
+Citation metadata are provided in `CITATION.cff`. The archived release is available at <https://doi.org/10.5281/zenodo.24788587>.

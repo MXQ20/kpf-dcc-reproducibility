@@ -5,6 +5,8 @@ type: software
 version: 1.0.0
 date-released: 2026-12-03
 license: MIT
+doi: 10.5281/zenodo.24788587
+repository-code: "https://github.com/MXQ20/kpf-dcc-reproducibility"
 authors:
   - family-names: Ma
     given-names: Xinqi
