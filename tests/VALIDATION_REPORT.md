@@ -11,7 +11,7 @@ This report checks the released files and saved outputs. It does not rerun the l
 | PASS | Required release files | missing=none |
 | PASS | Published topology inventory | JSON files=30; expected=30 |
 | PASS | Result JSON syntax | parsed=12; failures=0 |
-| PASS | Release manifest hashes | verified=158; failures=0 |
+| PASS | Release manifest hashes | verified=159; failures=0 |
 | PASS | Frozen input hash: Step14_OD_demand_injection_and_routing_response.mat | C1236E0E0D39AF6B4D0C1454253B019C9BAFD6824F60EB799BBF81C30B56BA99 |
 | PASS | Frozen input hash: Step18_five_signal_source_ablation_cascade.mat | F1ED961BBAE201E36C8577656DC08C9278486B746ABA07B34C20412255A1B2AA |
 | PASS | Frozen input hash: Step19_multinode_trigger_postforcing_causal_test.mat | AEBBCE955273A27A80173C289B7F653C438906013BC1C11B9A2A7FB8315CF56F |
