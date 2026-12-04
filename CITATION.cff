@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: "If you use this software or its released results, please cite this repository."
 title: "KPF-DCC reproducibility files"
 type: software
-version: 1.0.1
+version: 1.0.2
 date-released: 2026-12-04
 license: MIT
-doi: 10.5281/zenodo.24813484
+doi: 10.5281/zenodo.24830808
 repository-code: "https://github.com/MXQ20/kpf-dcc-reproducibility"
 authors:
   - family-names: Ma
@@ -31,6 +31,10 @@ authors:
     given-names: Qinghao
   - family-names: Zhang
     given-names: Zhiming
+  - family-names: Volos
+    given-names: Christos K.
+  - family-names: Qi
+    given-names: Huiqing
 keywords:
   - cascading failures
   - communication networks

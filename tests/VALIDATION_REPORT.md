@@ -97,8 +97,8 @@ This report checks the released files and saved outputs. It does not rerun the l
 
 ## Current controller hashes
 
-- `code\controller\henon_step24at_current_od_core.m`: `FB52DB7F14D5E9A07BEE53FEFAD5F51AFBCB9B856E490FAA31EFFA50A56A9BA5`
-- `code\controller\henon_step24at_ensemble_guard_core.m`: `8AACE95F8E1A061FD2CBC381C7943D156166915E0403899C51706ED0EBFF9E6B`
-- `code\analysis\henon_step24at_sequence_core.m`: `05A88F791472B775513F768A82374AF952FB198774F7A71B23B2EC222C6A4254`
+- `code\controller\henon_step24at_current_od_core.m`: `65C321103123918D93863CCDAA478E912EC0E6FF4EA277EC5113DA99E345A374`
+- `code\controller\henon_step24at_ensemble_guard_core.m`: `D221FCF4F105ECFA757B4C90FDF76ADE9E96FE6DC688AE7F89A45E8D6BE0557F`
+- `code\analysis\henon_step24at_sequence_core.m`: `8CD43C7838312D90A5C6CD14DFDCD561ABD1AEEBC07CB23D064055AAB8FEEA78`
 
 The controller hashes are recorded rather than compared with historical development hashes because the public package may consolidate path handling and explicit experiment configuration without changing the frozen result files.
